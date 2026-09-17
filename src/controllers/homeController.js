@@ -327,7 +327,7 @@ exports.greenlam = (req, res) => {
       description: "Explore Greenlam laminates, veneer laminates, and MFC solutions at Chawla Plywood.",
       keywords: "Greenlam, HPL, veneer laminates, MFC, Chawla Plywood",
       path: "/brand/greenlam",
-      image: "/assets/images/category/designer-laminates_1.jpg",
+      image: "/assets/images/brands/greenlam/greenlam/banner.jpg",
     }),
     view: "pages/brand/greenlam/main",
   });
@@ -339,7 +339,7 @@ exports.greenlamLaminates = (req, res) => {
       title: "Greenlam Laminates | Chawla Plywood",
       description: "Explore Greenlam HPL, HD Gloss, Unicore, performance, and specialty laminates.",
       path: "/brand/greenlam/laminates",
-      image: "/assets/images/category/designer-laminates_1.jpg",
+      image: "/assets/images/brands/greenlam/greenlam/banner.jpg",
     }),
     view: "pages/brand/greenlam/category/laminates/main",
   });
@@ -351,7 +351,7 @@ exports.greenlamMfc = (req, res) => {
       title: "Greenlam MFC | Chawla Plywood",
       description: "Explore Greenlam MFC Core, MFC Core+, and MFC HMR boards for interior furniture.",
       path: "/brand/greenlam/mfc",
-      image: "/assets/images/category/pre-lam-board.jpeg",
+      image: "/assets/images/brands/greenlam/greenlam/MFC/mfc-core.png",
     }),
     view: "pages/brand/greenlam/category/mfc/main",
   });
