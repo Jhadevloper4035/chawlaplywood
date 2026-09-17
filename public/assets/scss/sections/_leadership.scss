@@ -1,0 +1,77 @@
+@use "../abstracts/mixins" as *;
+
+.about-leadership {
+    padding-block: 88px;
+    background-color: var(--white);
+}
+
+.about-leadership__intro {
+    margin-bottom: 48px;
+    text-align: center;
+
+    h2 {
+        color: #4f4a45;
+        font-family: var(--heading-font);
+        font-size: clamp(30px, 3vw, 42px);
+        font-weight: 400;
+        letter-spacing: 0.08em;
+        line-height: 1.2;
+        text-transform: uppercase;
+    }
+}
+
+.about-leadership__intro .brand-about__divider {
+    margin-bottom: 0;
+}
+
+.about-leadership__grid {
+    max-width: 900px;
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px;
+}
+
+.about-leadership__member {
+    text-align: center;
+
+    h3 {
+        margin-top: 20px;
+        color: var(--template-color);
+        font-family: var(--template-font);
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    p {
+        margin-top: 2px;
+        color: var(--txt-light);
+        font-size: 15px;
+    }
+}
+
+.about-leadership__portrait {
+    aspect-ratio: 4 / 5;
+    border: 1px solid var(--border-color);
+    background-color: var(--template-bg);
+    overflow: hidden;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+@include md-screen {
+    .about-leadership {
+        padding-block: 100px;
+    }
+}
+
+@include max-screen(575px) {
+    .about-leadership__grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}

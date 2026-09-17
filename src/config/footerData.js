@@ -184,18 +184,19 @@ const productCategoryGroups = [
 }));
 
 const brands = [
-  { label: "Greenply", href: "/products" },
+  { label: "Greenply", href: "/brand/greenply" },
   { label: "Merino", href: "/brand/merino" },
   { label: "Action Tesa", href: "/brand/action-tesa" },
   { label: "Greenlam", href: "/brand/greenlam" },
   { label: "CenturyPly", href: "/brand/centuryply" },
+  { label: "Crossbond", href: "/brand/crossbond" },
 ];
 
 const brandCategories = [
   {
     label: "Greenply",
-    href: "/products",
-    categories: [{ label: "Plywood & Blockboard", href: "/products" }],
+    href: "/brand/greenply",
+    categories: [{ label: "Plywood & Blockboard", href: "/brand/greenply" }],
   },
   {
     label: "Merino",
@@ -226,14 +227,19 @@ const brandCategories = [
       { label: "Doors", href: "/brand/centuryply/doors" },
     ],
   },
+  {
+    label: "Crossbond",
+    href: "/brand/crossbond",
+    categories: [{ label: "Plywood", href: "/brand/crossbond" }],
+  },
 ];
 
 const quickLinks = [
-  { label: "About Us", href: "/default/about-us" },
+  { label: "About Us", href: "/about-us" },
   { label: "Infrastructure", href: "/default/our-projects" },
-  { label: "Gallery", href: "/default/news" },
+  { label: "News & Media", href: "/default/news" },
   { label: "Career", href: "/default/our-team" },
-  { label: "Contact Us", href: "/default/contact-us" },
+  { label: "Contact Us", href: "/contact-us" },
 ];
 
 const applications = [

@@ -1,0 +1,52 @@
+.about-showroom {
+    overflow: hidden;
+    padding-block: 88px;
+    background-color: var(--white);
+}
+
+.about-showroom__intro {
+    margin-bottom: 28px;
+}
+
+.about-showroom__controls {
+    display: flex;
+    justify-content: end;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.about-showroom__controls button {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    background-color: transparent;
+    color: var(--template-color);
+    font-size: 18px;
+    transition: var(--transition);
+}
+
+.about-showroom__controls button:hover,
+.about-showroom__controls button:focus-visible {
+    border-color: var(--primary-color);
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.about-showroom__slider {
+    overflow: visible;
+}
+
+.about-showroom__slide img {
+    width: 100%;
+    aspect-ratio: 0.92 / 1;
+    object-fit: cover;
+}
+
+@include md-screen {
+    .about-showroom {
+        padding-block: 100px;
+    }
+}

@@ -24,7 +24,7 @@
             </div>
 
             <nav class="motherwood-header__utility" aria-label="Quick links">
-              <a href="/default/contact-us">
+              <a href="/contact-us">
                 <i class="fa-solid fa-location-dot"></i>
                 <span>Dealer Locator</span>
               </a>
@@ -36,10 +36,10 @@
                 <i class="fa-regular fa-pen-to-square"></i>
                 <span>Blogs</span>
               </a>
-              <a href="/default/" aria-label="Global website">
+              <a href="/" aria-label="Global website">
                 <i class="fa-solid fa-globe"></i>
               </a>
-              <a class="motherwood-header__flag-link" href="/default/" aria-label="India website">
+              <a class="motherwood-header__flag-link" href="/" aria-label="India website">
                 <span class="motherwood-header__flag" aria-hidden="true">
                   <span></span>
                   <span></span>
@@ -57,7 +57,7 @@
             <div class="main-header__menu-box">
               <nav class="navbar p-0">
                 <div class="navbar-logo">
-                  <a href="/default/">
+                  <a href="/">
                     <img class="navbar-logo__image--motherwood" src="/assets/images/logo/chawla-logo-white-01.png"
                       alt="Chawla Plywood" />
                   </a>
@@ -72,20 +72,11 @@
 
 
                        <li class="navbar__item nav-fade">
-                        <a href="/">About Us</a>
+                        <a href="/about-us">About Us</a>
                       </li>
 
 
 
-                      <li class="navbar__item navbar__item--has-children nav-fade">
-                        <a href="#" class="navbar__dropdown-label dropdown-label-alter">Corporate</a>
-                        <ul class="navbar__sub-menu">
-                          <li><a href="/default/about-us">About Us</a></li>
-                          <li>
-                            <a href="/default/our-projects">Infrastructure</a>
-                          </li>
-                        </ul>
-                      </li>
                       <li class="navbar__item navbar__item--has-children nav-fade">
                         <a href="/products" class="navbar__dropdown-label dropdown-label-alter">Products</a>
                         <ul class="navbar__sub-menu">
@@ -101,8 +92,16 @@
                           <% }) %>
                         </ul>
                       </li>
+                      <li class="navbar__item navbar__item--has-children nav-fade">
+                        <a href="/brands" class="navbar__dropdown-label dropdown-label-alter">Brands</a>
+                        <ul class="navbar__sub-menu">
+                          <% (headerMenu.brands || []).forEach((brand) => { %>
+                            <li><a href="<%= brand.href %>"><%= brand.label %></a></li>
+                          <% }) %>
+                        </ul>
+                      </li>
                       <li class="navbar__item nav-fade">
-                        <a href="/default/news">Gallery</a>
+                        <a href="/default/news">News &amp; Media</a>
                       </li>
                       <li class="navbar__item navbar__item--has-children nav-fade">
                         <a href="#" class="navbar__dropdown-label dropdown-label-alter">Career</a>
@@ -111,21 +110,21 @@
                             <a href="/default/our-team">Working With Us</a>
                           </li>
                           <li>
-                            <a href="/default/contact-us">Apply for Job</a>
+                            <a href="/contact-us">Apply for Job</a>
                           </li>
                         </ul>
                       </li>
                       <li class="navbar__item nav-fade">
-                        <a href="/default/contact-us">Contact Us</a>
+                        <a href="/contact-us">Contact Us</a>
                       </li>
                     </ul>
                   </div>
-                  <div class="navbar__options">
-                    <div class="navbar__mobile-options d-none d-sm-block">
-                      <a class="btn-primary" href="/default/contact-us">
+                    <div class="navbar__options">
+                      <div class="navbar__mobile-options d-none d-sm-block">
+                      <button class="btn-primary" type="button" data-bs-toggle="modal" data-bs-target="#enquiryModal">
                         <span class="btn-animated-text" data-text="Get Quote">Get Quote</span>
-                      </a>
-                    </div>
+                      </button>
+                      </div>
                     <button class="open-offcanvas-nav d-flex d-xl-none" aria-label="toggle mobile menu"
                       title="open offcanvas menu">
                       <span class="icon-bar top-bar"></span>

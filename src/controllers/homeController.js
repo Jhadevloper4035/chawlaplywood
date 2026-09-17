@@ -151,6 +151,60 @@ exports.products = (req, res) => {
   });
 };
 
+exports.about = (req, res) => {
+  res.render("public/layouts/main", {
+    seo: buildSeo({
+      title: "About Us | Chawla Plywood",
+      description:
+        "Learn about Chawla Plywood and our range of materials for furniture and interior projects.",
+      path: "/about-us",
+      image: "/assets/images/banner/11.jpg",
+    }),
+    view: "pages/about-us",
+  });
+};
+
+exports.brandsPage = (req, res) => {
+  res.render("public/layouts/main", {
+    seo: buildSeo({
+      title: "Brands | Chawla Plywood",
+      description: "Explore Merino, Greenply, Action Tesa, Greenlam, CenturyPly, and Crossbond at Chawla Plywood.",
+      keywords: "Merino, Greenply, Action Tesa, Greenlam, CenturyPly, Crossbond, Chawla Plywood",
+      path: "/brands",
+      image: "/assets/images/brands/meerino.jpg",
+    }),
+    view: "pages/brands",
+  });
+};
+
+exports.contact = (req, res) => {
+  res.render("public/layouts/main", {
+    seo: buildSeo({
+      title: "Contact Us | Chawla Plywood",
+      description:
+        "Contact Chawla Plywood for product guidance, material selection, and interior project enquiries.",
+      path: "/contact-us",
+      image: "/assets/images/banner/11.jpg",
+    }),
+    view: "pages/contact-us",
+  });
+};
+
+exports.greenply = (req, res) => {
+  res.render("public/layouts/main", {
+    seo: buildSeo({
+      title: "Greenply | Chawla Plywood",
+      description:
+        "Explore Greenply plywood, doors, veneers, MDF, PVC, and flooring solutions at Chawla Plywood.",
+      keywords:
+        "Greenply, plywood, blockboard, doors, veneers, MDF, PVC, flooring, Chawla Plywood",
+      path: "/brand/greenply",
+      image: "/assets/images/brands/greenply.jpg",
+    }),
+    view: "pages/brand/greenply/main",
+  });
+};
+
 exports.merino = (req, res) => {
   res.render("public/layouts/main", {
     seo: buildSeo({
@@ -165,20 +219,7 @@ exports.merino = (req, res) => {
   });
 };
 
-exports.merinoLaminates = (req, res) => {
-  res.render("public/layouts/main", {
-    seo: buildSeo({
-      title: "Merino Laminates | Chawla Plywood",
-      description:
-        "Explore Merino laminate surface options for furniture, kitchens, wardrobes, and interior projects at Chawla Plywood.",
-      keywords:
-        "Merino Laminates, Merino laminate sheets, decorative laminates, Chawla Plywood",
-      path: "/brand/merino/laminate",
-      image: "/assets/images/banner/meerino-laminate-banner-1.webp",
-    }),
-    view: "pages/brand/merino/category/laminate/main",
-  });
-};
+exports.merinoLaminates = (req, res) => res.redirect("/products");
 
 exports.merinoPanels = (req, res) => {
   res.render("public/layouts/main", {
@@ -248,7 +289,7 @@ exports.centuryLaminates = (req, res) => {
     seo: buildSeo({
       title: "CenturyLaminates | Chawla Plywood",
       description: "Explore CenturyLaminates Lookbook, Starline, LinerPro, and Magnum Collection.",
-      path: "/brand/centuryply/laminates",
+      path: "/brand/centuryply/centurylaminates",
       image: "/assets/images/category/designer-laminates_1.jpg",
     }),
     view: "pages/brand/centuryply/category/laminates/main",
@@ -260,7 +301,7 @@ exports.centuryVeneers = (req, res) => {
     seo: buildSeo({
       title: "CenturyVeneers | Chawla Plywood",
       description: "Explore CenturyVeneers NatzuraWoods and SenzuraStyles collections.",
-      path: "/brand/centuryply/veneers",
+      path: "/brand/centuryply/centuryveneers",
       image: "/assets/images/category/veneer_1.jpg",
     }),
     view: "pages/brand/centuryply/category/veneers/main",
@@ -272,7 +313,7 @@ exports.centuryDoors = (req, res) => {
     seo: buildSeo({
       title: "CenturyDoors | Chawla Plywood",
       description: "Explore CenturyDoors flush, panel moulded, and decorative doors.",
-      path: "/brand/centuryply/doors",
+      path: "/brand/centuryply/centurydoors",
       image: "/assets/images/products/flush-doors/doors_1.webp",
     }),
     view: "pages/brand/centuryply/category/doors/main",
@@ -301,6 +342,67 @@ exports.greenlamLaminates = (req, res) => {
       image: "/assets/images/category/designer-laminates_1.jpg",
     }),
     view: "pages/brand/greenlam/category/laminates/main",
+  });
+};
+
+exports.greenlamMfc = (req, res) => {
+  res.render("public/layouts/main", {
+    seo: buildSeo({
+      title: "Greenlam MFC | Chawla Plywood",
+      description: "Explore Greenlam MFC Core, MFC Core+, and MFC HMR boards for interior furniture.",
+      path: "/brand/greenlam/mfc",
+      image: "/assets/images/category/pre-lam-board.jpeg",
+    }),
+    view: "pages/brand/greenlam/category/mfc/main",
+  });
+};
+
+exports.crossbond = (req, res) => {
+  res.render("public/layouts/main", {
+    seo: buildSeo({
+      title: "Crossbond | Chawla Plywood",
+      description: "Explore Crossbond plywood and interior board solutions at Chawla Plywood.",
+      keywords: "Crossbond, plywood, interior boards, Chawla Plywood",
+      path: "/brand/crossbond",
+      image: "/assets/images/brands/crossbond.jpg",
+    }),
+    view: "pages/brand/crossbond/main",
+  });
+};
+
+exports.crossbondFiberboards = (req, res) => {
+  res.render("public/layouts/main", {
+    seo: buildSeo({
+      title: "Crossbond Fiber Boards | Chawla Plywood",
+      description: "Explore Crossbond MDF, CARB MDF, HDMR-MAX, and BOILTOUGH BWP-HDF-FR boards.",
+      path: "/brand/crossbond/fiberboards",
+      image: "/assets/images/banner/mdf-board.jpeg",
+    }),
+    view: "pages/brand/crossbond/category/fiberboards/main",
+  });
+};
+
+exports.crossbondValueAddedBoards = (req, res) => {
+  res.render("public/layouts/main", {
+    seo: buildSeo({
+      title: "Crossbond Value Added Boards | Chawla Plywood",
+      description: "Explore Crossbond Crystal UV Gloss, UHD Acrylic, and Feather Touch Matt panels.",
+      path: "/brand/crossbond/valueaddedboards",
+      image: "/assets/images/category/uv-boards_1.jpg",
+    }),
+    view: "pages/brand/crossbond/category/valueaddedboards/main",
+  });
+};
+
+exports.crossbondChipboard = (req, res) => {
+  res.render("public/layouts/main", {
+    seo: buildSeo({
+      title: "Crossbond Chip Boards | Chawla Plywood",
+      description: "Explore Crossbond particle board solutions for furniture and interior applications.",
+      path: "/brand/crossbond/chipboard",
+      image: "/assets/images/category/pre-lam-board.jpeg",
+    }),
+    view: "pages/brand/crossbond/category/chipboard/main",
   });
 };
 

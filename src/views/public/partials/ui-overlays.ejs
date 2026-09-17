@@ -20,3 +20,66 @@
       </svg>
     </button>
     <!-- ==== / scroll to top end ==== -->
+
+    <div class="modal fade enquiry-modal" id="enquiryModal" tabindex="-1" aria-labelledby="enquiryModalTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-body enquiry-modal__body" data-lenis-prevent>
+            <button class="enquiry-modal__close" type="button" data-bs-dismiss="modal" aria-label="Close enquiry form">
+              <i class="ti ti-x" aria-hidden="true"></i>
+            </button>
+            <h2 id="enquiryModalTitle">Enquire Now</h2>
+            <form class="enquiry-modal__form" action="mailto:info@motherwood.in?subject=Website%20enquiry" method="post" enctype="text/plain">
+              <label class="visually-hidden" for="enquiryModalName">Your name</label>
+              <input id="enquiryModalName" name="name" type="text" placeholder="Your Name" autocomplete="name" required />
+
+              <label class="visually-hidden" for="enquiryModalPhone">Phone number</label>
+              <input id="enquiryModalPhone" name="phone" type="tel" placeholder="Phone Number" autocomplete="tel" required />
+
+              <label class="visually-hidden" for="enquiryModalEmail">Email address</label>
+              <input id="enquiryModalEmail" name="email" type="email" placeholder="Email Address" autocomplete="email" required />
+
+              <div class="enquiry-modal__location">
+                <label class="visually-hidden" for="enquiryModalState">State</label>
+                <select id="enquiryModalState" name="state" autocomplete="address-level1" required>
+                  <option value="" selected disabled>Select State</option>
+                  <option>Delhi</option>
+                  <option>Haryana</option>
+                  <option>Punjab</option>
+                  <option>Uttar Pradesh</option>
+                  <option>Other</option>
+                </select>
+                <label class="visually-hidden" for="enquiryModalCity">City</label>
+                <select id="enquiryModalCity" name="city" autocomplete="address-level2" required>
+                  <option value="" selected disabled>Select City</option>
+                  <option>Delhi</option>
+                  <option>Gurugram</option>
+                  <option>Noida</option>
+                  <option>Other</option>
+                </select>
+              </div>
+
+              <label class="visually-hidden" for="enquiryModalProduct">Product enquiry</label>
+              <input id="enquiryModalProduct" name="product" type="text" placeholder="Enquire For Product" />
+
+              <label class="visually-hidden" for="enquiryModalMessage">Message</label>
+              <textarea id="enquiryModalMessage" name="message" placeholder="Message"></textarea>
+
+              <label class="enquiry-modal__consent">
+                <input name="consent" type="checkbox" required />
+                <span>By submitting this form, you agree to our <strong>Privacy Policy</strong> and <strong>Terms of Service.</strong></span>
+              </label>
+
+              <button class="enquiry-modal__submit" type="submit">Send An Enquiry</button>
+            </form>
+            <div class="enquiry-modal__contact-actions">
+              <a class="enquiry-modal__whatsapp" href="https://wa.me/919650024478?text=Hi%20Chawla%20Plywood%2C%20I%20need%20product%20guidance." target="_blank" rel="noopener">
+                <span>Talk to us</span>
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              </a>
+              <a class="enquiry-modal__phone" href="tel:18005722122">Instant Help - 1800-5722-122</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>

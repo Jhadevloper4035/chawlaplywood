@@ -817,6 +817,56 @@
             });
         }
 
+        if ($(".about-journey__slider").length > 0) {
+            new Swiper(".about-journey__slider", {
+                speed: 700,
+                slidesPerView: 1,
+                spaceBetween: 20,
+                grabCursor: true,
+                navigation: {
+                    nextEl: ".about-journey__next",
+                    prevEl: ".about-journey__prev",
+                },
+                breakpoints: {
+                    576: {
+                        slidesPerView: 2,
+                        spaceBetween: 22,
+                    },
+                    992: {
+                        slidesPerView: 3,
+                        spaceBetween: 28,
+                    },
+                    1200: {
+                        slidesPerView: 4.15,
+                        spaceBetween: 30,
+                    },
+                },
+            });
+        }
+
+        if ($(".about-showroom__slider").length > 0) {
+            new Swiper(".about-showroom__slider", {
+                speed: 700,
+                slidesPerView: 1.1,
+                spaceBetween: 20,
+                grabCursor: true,
+                navigation: {
+                    nextEl: ".about-showroom__next",
+                    prevEl: ".about-showroom__prev",
+                },
+                breakpoints: {
+                    576: {
+                        slidesPerView: 2,
+                        spaceBetween: 22,
+                    },
+                    992: {
+                        slidesPerView: 3,
+                        spaceBetween: 28,
+                    },
+                },
+            });
+        }
+
         /**
          * ======================================
          * 12. project four slider

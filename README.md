@@ -43,7 +43,7 @@ res.render("public/layouts/main", {
     schema: {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      name: "Page Title",
+      name: "Page Title", 
     },
   }),
 });

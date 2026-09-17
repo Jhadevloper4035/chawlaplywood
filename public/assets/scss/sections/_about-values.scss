@@ -1,0 +1,102 @@
+@use "../abstracts/mixins" as *;
+
+.about-values {
+    padding-block: 88px;
+    background-color: var(--white);
+}
+
+.about-values__intro {
+    max-width: 800px;
+    margin: 0 auto 48px;
+    text-align: center;
+
+    h2 {
+        color: var(--txt-light);
+        font-family: var(--heading-font);
+        font-size: clamp(28px, 3vw, 40px);
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        line-height: 1.2;
+        text-transform: uppercase;
+    }
+
+    p {
+        color: var(--txt-light);
+        font-family: var(--template-font);
+        font-size: clamp(17px, 1.5vw, 21px);
+        line-height: 1.8;
+    }
+}
+
+.about-values__divider {
+    width: 2px;
+    height: 36px;
+    display: block;
+    margin: 22px auto;
+    background-color: var(--txt-light);
+}
+
+.about-values__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.about-values__card {
+    min-height: 360px;
+    padding: 24px;
+    background-color: var(--white);
+    box-shadow: 0 10px 28px rgba(9, 4, 2, 0.1);
+
+    h3 {
+        margin-top: 26px;
+        color: var(--template-color);
+        font-family: var(--heading-font);
+        font-size: 24px;
+        font-weight: 400;
+        letter-spacing: 0.08em;
+        line-height: 1.2;
+        text-transform: uppercase;
+    }
+
+    p {
+        margin-top: 22px;
+        color: var(--txt-light);
+        font-family: var(--template-font);
+        font-size: 17px;
+        line-height: 1.8;
+    }
+}
+
+.about-values__icon {
+    width: 90px;
+    aspect-ratio: 1;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background-color: var(--txt-light);
+    color: var(--white);
+    font-size: 36px;
+}
+
+@include md-screen {
+    .about-values {
+        padding-block: 100px;
+    }
+}
+
+@include max-screen(991px) {
+    .about-values__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@include max-screen(575px) {
+    .about-values__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-values__card {
+        min-height: 0;
+    }
+}

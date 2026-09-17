@@ -1085,6 +1085,10 @@
     .navbar__sub-menu {
         background-color: #1e1a1a;
 
+        .active>a {
+            color: #F5F2EE;
+        }
+
         a {
             border-bottom-color: #483535;
 
@@ -1330,6 +1334,28 @@
 
         .main-header__menu-box {
             padding-top: 0px;
+        }
+    }
+}
+
+@media only screen and (min-width: 1200px) {
+    .motherwood-header {
+        .navbar {
+            position: relative;
+        }
+
+        .navbar__menu {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .navbar__item {
+            flex: 0 0 auto;
+
+            >a {
+                white-space: nowrap;
+            }
         }
     }
 }

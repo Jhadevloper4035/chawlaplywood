@@ -87,6 +87,10 @@
 @use "./sections/overview" as overview;
 @use "./sections/video" as video;
 @use "./sections/about" as about;
+@use "./sections/about-values" as aboutValues;
+@use "./sections/journey" as journey;
+@use "./sections/showroom-gallery" as showroomGallery;
+@use "./sections/leadership" as leadership;
 @use "./sections/work" as work;
 @use "./sections/service" as service;
 @use "./sections/process" as process;
@@ -111,3 +115,143 @@
 
 // rtl mode
 @use "./rtl-mode";
+
+.enquiry-modal .modal-dialog {
+  max-width: 430px;
+}
+
+.enquiry-modal .modal-content {
+  border: 0;
+  border-radius: 10px;
+}
+
+.enquiry-modal__body {
+  position: relative;
+  padding: 28px 20px 22px;
+}
+
+.enquiry-modal__body h2 {
+  color: var(--txt-light);
+  font-family: var(--heading-font);
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.enquiry-modal__close {
+  position: absolute;
+  top: -19px;
+  right: -19px;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: #ed1024;
+  color: #ffffff;
+  font-size: 22px;
+}
+
+.enquiry-modal__form {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.enquiry-modal__form input,
+.enquiry-modal__form select,
+.enquiry-modal__form textarea {
+  width: 100%;
+  min-height: 39px;
+  border: 1px solid #8e8e8e;
+  border-radius: 6px;
+  background: #ffffff;
+  color: var(--txt-light);
+  font-size: 13px;
+  padding: 9px 14px;
+}
+
+.enquiry-modal__form textarea {
+  min-height: 68px;
+  resize: vertical;
+}
+
+.enquiry-modal__location,
+.enquiry-modal__contact-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.enquiry-modal__consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #707070;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.enquiry-modal__consent input {
+  width: 20px;
+  min-width: 20px;
+  min-height: 20px;
+  margin: 0;
+}
+
+.enquiry-modal__consent strong {
+  color: #ed1024;
+  font-weight: 600;
+}
+
+.enquiry-modal__submit {
+  min-height: 42px;
+  border: 0;
+  border-radius: 4px;
+  background: #ed1024;
+  color: #ffffff;
+  font-family: var(--heading-font);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.enquiry-modal__contact-actions {
+  margin-top: 14px;
+}
+
+.enquiry-modal__contact-actions a {
+  min-height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.enquiry-modal__whatsapp {
+  color: #25a942;
+}
+
+.enquiry-modal__whatsapp i {
+  font-size: 21px;
+}
+
+.enquiry-modal__phone {
+  color: #3f3f3f;
+}
+
+@media only screen and (max-width: 420px) {
+  .enquiry-modal .modal-dialog {
+    margin: 16px;
+  }
+
+  .enquiry-modal__close {
+    top: -12px;
+    right: -8px;
+  }
+}

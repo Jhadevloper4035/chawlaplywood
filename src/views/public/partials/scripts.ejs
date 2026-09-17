@@ -196,3 +196,37 @@
       });
     });
   </script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const form = document.querySelector("[data-contact-enquiry]");
+      const status = document.querySelector("[data-contact-enquiry-status]");
+      if (!form || !status) return;
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const data = new FormData(form);
+        const message = [
+          "Hello Chawla Plywood, I have an enquiry.",
+          "Name: " + data.get("name"),
+          "Phone: " + data.get("phone"),
+          "Email: " + data.get("email"),
+          "Requirement: " + data.get("subject"),
+          data.get("message") ? "Project details: " + data.get("message") : "",
+        ].filter(Boolean).join("\n");
+        const chat = window.open(
+          "https://wa.me/919650024478?text=" + encodeURIComponent(message),
+          "_blank",
+        );
+
+        if (!chat) {
+          status.textContent = "Please allow pop-ups to send your enquiry on WhatsApp.";
+          return;
+        }
+
+        chat.opener = null;
+        status.textContent = "Your enquiry is ready in WhatsApp. Please send the message to reach our team.";
+        form.reset();
+      });
+    });
+  </script>
