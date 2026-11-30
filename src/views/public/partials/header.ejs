@@ -32,7 +32,7 @@
                 <i class="fa-regular fa-newspaper"></i>
                 <span>E-Catalogue</span>
               </a>
-              <a href="/default/news">
+              <a href="/news">
                 <i class="fa-regular fa-pen-to-square"></i>
                 <span>Blogs</span>
               </a>
@@ -92,16 +92,8 @@
                           <% }) %>
                         </ul>
                       </li>
-                      <li class="navbar__item navbar__item--has-children nav-fade">
-                        <a href="/brands" class="navbar__dropdown-label dropdown-label-alter">Brands</a>
-                        <ul class="navbar__sub-menu">
-                          <% (headerMenu.brands || []).forEach((brand) => { %>
-                            <li><a href="<%= brand.href %>"><%= brand.label %></a></li>
-                          <% }) %>
-                        </ul>
-                      </li>
                       <li class="navbar__item nav-fade">
-                        <a href="/default/news">News &amp; Media</a>
+                        <a href="/news">Blogs</a>
                       </li>
                       <li class="navbar__item navbar__item--has-children nav-fade">
                         <a href="#" class="navbar__dropdown-label dropdown-label-alter">Career</a>

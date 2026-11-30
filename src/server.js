@@ -1,6 +1,19 @@
 const app = require("./app");
 const config = require("./config/appConfig");
+const connectDatabase = require("./config/database");
 
-app.listen(config.port, () => {
-  console.log(`Chawla Plywood app running at http://localhost:${config.port}`);
-});
+const startServer = async () => {
+  try {
+    
+    await connectDatabase();
+
+    app.listen(config.port, () => {
+      console.log(`App Is running at http://localhost:${config.port}`);
+    });
+  } catch (error) {
+    console.error("Unable to connect to MongoDB.");
+    process.exit(1);
+  }
+};
+
+startServer();

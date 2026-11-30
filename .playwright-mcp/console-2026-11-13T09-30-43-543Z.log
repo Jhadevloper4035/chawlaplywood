@@ -1,0 +1,4 @@
+[     368ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:3000/assets/fonts/MaisonNeue-Book.woff2:1
+[     369ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:3000/assets/fonts/MaisonNeue-Demi.woff2:1
+[     404ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:3000/assets/fonts/MaisonNeue-Book.woff:1
+[     405ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:3000/assets/fonts/MaisonNeue-Demi.woff:1

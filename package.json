@@ -3,20 +3,25 @@
   "version": "1.0.0",
   "description": "Chawla Plywood Express and EJS website",
   "main": "src/server.js",
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "start": "node src/server.js",
     "dev": "nodemon src/server.js",
-    "check": "node --check src/server.js && node --check src/app.js && node --check api/index.js && node --test src/controllers/homeController.test.js",
-    "vercel-build": "npm run check"
+    "check": "node --check src/server.js && node --check src/app.js && node --check api/index.js && node --check src/config/database.js && node --check src/config/seo.js && node --check src/middleware/errorHandler.js && node --check src/models/Product.js && node --check src/models/SeoMeta.js && node --check scripts/importMerinoLaminates.js && node --test test/app.test.js test/config/seo.test.js test/controllers/homeController.test.js test/config/database.test.js test/data/merinoLaminates.test.js test/models/Product.test.js test/models/SeoMeta.test.js test/middleware/errorHandler.test.js",
+    "import:merino": "node scripts/importMerinoLaminates.js"
   },
   "dependencies": {
     "body-parser": "^2.3.0",
     "dotenv": "^17.4.2",
     "ejs": "^3.1.10",
     "express": "^4.19.2",
-    "express-validator": "^7.3.2"
+    "express-validator": "^7.3.2",
+    "mongoose": "^9.11.1"
   },
   "devDependencies": {
-    "nodemon": "^3.1.14"
+    "nodemon": "^3.1.14",
+    "sharp": "^0.35.5"
   }
 }

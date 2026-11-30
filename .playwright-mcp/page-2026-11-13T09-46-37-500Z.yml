@@ -1,0 +1,279 @@
+- generic [ref=f12e2]:
+  - generic [ref=f12e4]:
+    - generic [ref=f12e5]: LOADING
+    - generic [ref=f12e9]: 13%
+  - banner [ref=f12e10]:
+    - navigation [ref=f12e15]:
+      - link [ref=f12e17] [cursor=pointer]:
+        - /url: /
+        - img "Chawla Plywood" [ref=f12e18]
+      - generic [ref=f12e19]:
+        - list [ref=f12e21]:
+          - listitem [ref=f12e22]:
+            - link "Home" [ref=f12e23] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f12e24]:
+            - link "About Us" [ref=f12e25] [cursor=pointer]:
+              - /url: /about-us
+          - listitem [ref=f12e26]:
+            - link "Products" [ref=f12e27] [cursor=pointer]:
+              - /url: /products
+          - listitem [ref=f12e28]:
+            - link "Blogs" [ref=f12e29] [cursor=pointer]:
+              - /url: /news
+          - listitem [ref=f12e30]:
+            - link "Career" [ref=f12e31] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f12e32]:
+            - link "Contact Us" [ref=f12e33] [cursor=pointer]:
+              - /url: /contact-us
+        - button "G G e e t t Q Q u u o o t t e e" [ref=f12e36] [cursor=pointer]:
+          - generic [ref=f12e37]:
+            - generic [ref=f12e38]: G G
+            - generic [ref=f12e39]: e e
+            - generic [ref=f12e40]: t t
+            - generic [ref=f12e42]: Q Q
+            - generic [ref=f12e43]: u u
+            - generic [ref=f12e44]: o o
+            - generic [ref=f12e45]: t t
+            - generic [ref=f12e46]: e e
+  - text: + + + + + + + + + + + + + +
+  - main [ref=f12e47]:
+    - 'region "MDF vs HDHMR: How to Choose the Right Board for Your Interior Project" [ref=f12e48]':
+      - generic [ref=f12e49]:
+        - navigation "Breadcrumb" [ref=f12e50]:
+          - link "Home" [ref=f12e51] [cursor=pointer]:
+            - /url: /
+          - generic [aria-hidden] [ref=f12e52]: /
+          - generic [ref=f12e53]: Blogs
+        - generic [ref=f12e54]:
+          - article [ref=f12e55]:
+            - paragraph [ref=f12e56]:
+              - text: Chawla Plywood Guide
+              - generic [aria-hidden] [ref=f12e57]: •
+              - text: Boards & Interiors
+            - 'heading "MDF vs HDHMR: How to Choose the Right Board for Your Interior Project" [level=1] [ref=f12e58]'
+            - figure [ref=f12e59]:
+              - img "Contemporary interior with a dark wood-panel wall" [ref=f12e60]
+            - generic [ref=f12e61]:
+              - paragraph [ref=f12e62]: The right board begins with the project. Consider where the furniture will be used, the finish you want, and the level of everyday wear the surface needs to handle.
+              - paragraph [ref=f12e63]: For cabinets, wardrobes, wall panels, and other interior applications, compare the board's intended use before selecting its thickness, surface finish, and laminate. Taking a sample into the actual room also helps you assess colour and texture in the right light.
+              - paragraph [ref=f12e64]: Bring your room dimensions, application details, and inspiration images when you visit Chawla Plywood. Our team can help you compare suitable material options for your project.
+            - link "E E x x p p l l o o r r e e P P r r o o d d u u c c t t s s" [ref=f12e65] [cursor=pointer]:
+              - /url: /products
+              - generic [ref=f12e66]:
+                - generic [ref=f12e67]: E E
+                - generic [ref=f12e68]: x x
+                - generic [ref=f12e69]: p p
+                - generic [ref=f12e70]: l l
+                - generic [ref=f12e71]: o o
+                - generic [ref=f12e72]: r r
+                - generic [ref=f12e73]: e e
+                - generic [ref=f12e75]: P P
+                - generic [ref=f12e76]: r r
+                - generic [ref=f12e77]: o o
+                - generic [ref=f12e78]: d d
+                - generic [ref=f12e79]: u u
+                - generic [ref=f12e80]: c c
+                - generic [ref=f12e81]: t t
+                - generic [ref=f12e82]: s s
+          - complementary "Blog navigation" [ref=f12e83]:
+            - generic [ref=f12e84]:
+              - heading "Top Searches" [level=2] [ref=f12e85]
+              - list [ref=f12e86]:
+                - listitem [ref=f12e87]:
+                  - 'link "MDF vs HDHMR: Which Board Fits Your Project?" [ref=f12e88] [cursor=pointer]':
+                    - /url: "#mdf-vs-hdhmr"
+                - listitem [ref=f12e89]:
+                  - link "Plywood vs MDF for Furniture" [ref=f12e90] [cursor=pointer]:
+                    - /url: "#plywood-vs-mdf"
+                - listitem [ref=f12e91]:
+                  - link "How to Choose Kitchen Laminates" [ref=f12e92] [cursor=pointer]:
+                    - /url: "#kitchen-laminates"
+                - listitem [ref=f12e93]:
+                  - link "A Guide to Pre-Laminated Boards" [ref=f12e94] [cursor=pointer]:
+                    - /url: "#pre-laminated-boards"
+                - listitem [ref=f12e95]:
+                  - link "Choosing Materials for Wardrobes" [ref=f12e96] [cursor=pointer]:
+                    - /url: "#wardrobe-materials"
+            - generic [ref=f12e97]:
+              - heading "Blog Categories" [level=2] [ref=f12e98]
+              - list [ref=f12e99]:
+                - listitem [ref=f12e100]: Boards & Panels
+                - listitem [ref=f12e101]: Laminates
+                - listitem [ref=f12e102]: Interior Planning
+        - region "Latest Blogs" [ref=f12e103]:
+          - generic [ref=f12e104]:
+            - heading "Latest Blogs" [level=2] [ref=f12e105]
+            - paragraph [ref=f12e107]: Five practical guides for common furniture and interior material searches.
+          - generic [ref=f12e108]:
+            - article [ref=f12e109]:
+              - generic [ref=f12e110]: 01 · Boards & Panels
+              - 'heading "MDF vs HDHMR: Which Board Fits Your Project?" [level=3] [ref=f12e111]'
+              - paragraph [ref=f12e112]: Compare your application, finish, and expected exposure before making a choice.
+            - article [ref=f12e113]:
+              - generic [ref=f12e114]: 02 · Boards & Panels
+              - heading "Plywood vs MDF for Furniture" [level=3] [ref=f12e115]
+              - paragraph [ref=f12e116]: Understand the questions to ask when planning furniture for different rooms.
+            - article [ref=f12e117]:
+              - generic [ref=f12e118]: 03 · Laminates
+              - heading "How to Choose Kitchen Laminates" [level=3] [ref=f12e119]
+              - paragraph [ref=f12e120]: Use your kitchen style, light, and daily use to narrow finish options.
+            - article [ref=f12e121]:
+              - generic [ref=f12e122]: 04 · Boards & Panels
+              - heading "A Guide to Pre-Laminated Boards" [level=3] [ref=f12e123]
+              - paragraph [ref=f12e124]: Plan board colour, texture, and edge detailing together for a cohesive result.
+            - article [ref=f12e125]:
+              - generic [ref=f12e126]: 05 · Interior Planning
+              - heading "Choosing Materials for Wardrobes" [level=3] [ref=f12e127]
+              - paragraph [ref=f12e128]: Match the board and finish to your wardrobe layout and design direction.
+  - contentinfo [ref=f12e129]:
+    - generic [ref=f12e130]:
+      - generic [ref=f12e131]:
+        - navigation "Product categories" [ref=f12e132]:
+          - heading "Categories" [level=3] [ref=f12e133]
+          - list [ref=f12e134]:
+            - listitem [ref=f12e135]:
+              - link "Laminates" [ref=f12e136] [cursor=pointer]:
+                - /url: /products/laminates
+            - listitem [ref=f12e137]:
+              - link "Panels" [ref=f12e138] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f12e139]:
+              - link "Solid Surfaces" [ref=f12e140] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f12e141]:
+              - link "FABWOOD" [ref=f12e142] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f12e143]:
+              - link "Fiber Boards" [ref=f12e144] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f12e145]:
+              - link "Chip Boards" [ref=f12e146] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f12e147]:
+              - link "Value Added Boards" [ref=f12e148] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f12e149]:
+              - link "Boards" [ref=f12e150] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f12e151]:
+              - link "Doors" [ref=f12e152] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f12e153]:
+              - link "Veneer Laminates" [ref=f12e154] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f12e155]:
+              - link "MFC" [ref=f12e156] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f12e157]:
+              - link "CenturyLaminates" [ref=f12e158] [cursor=pointer]:
+                - /url: /brand/centuryply/laminates
+            - listitem [ref=f12e159]:
+              - link "CenturyVeneers" [ref=f12e160] [cursor=pointer]:
+                - /url: /brand/centuryply/veneers
+            - listitem [ref=f12e161]:
+              - link "CenturyDoors" [ref=f12e162] [cursor=pointer]:
+                - /url: /brand/centuryply/doors
+        - navigation "Brands" [ref=f12e163]:
+          - heading "Brands" [level=3] [ref=f12e164]
+          - list [ref=f12e165]:
+            - listitem [ref=f12e166]:
+              - link "Greenply" [ref=f12e167] [cursor=pointer]:
+                - /url: /brand/greenply
+            - listitem [ref=f12e168]:
+              - link "Merino" [ref=f12e169] [cursor=pointer]:
+                - /url: /brand/merino
+            - listitem [ref=f12e170]:
+              - link "Action Tesa" [ref=f12e171] [cursor=pointer]:
+                - /url: /brand/action-tesa
+            - listitem [ref=f12e172]:
+              - link "Greenlam" [ref=f12e173] [cursor=pointer]:
+                - /url: /brand/greenlam
+            - listitem [ref=f12e174]:
+              - link "CenturyPly" [ref=f12e175] [cursor=pointer]:
+                - /url: /brand/centuryply
+            - listitem [ref=f12e176]:
+              - link "Crossbond" [ref=f12e177] [cursor=pointer]:
+                - /url: /brand/crossbond
+        - navigation "Quick links" [ref=f12e178]:
+          - heading "Quick Links" [level=3] [ref=f12e179]
+          - list [ref=f12e180]:
+            - listitem [ref=f12e181]:
+              - link "About Us" [ref=f12e182] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=f12e183]:
+              - link "Infrastructure" [ref=f12e184] [cursor=pointer]:
+                - /url: /default/our-projects
+            - listitem [ref=f12e185]:
+              - link "News & Media" [ref=f12e186] [cursor=pointer]:
+                - /url: /news
+            - listitem [ref=f12e187]:
+              - link "Career" [ref=f12e188] [cursor=pointer]:
+                - /url: /default/our-team
+            - listitem [ref=f12e189]:
+              - link "Contact Us" [ref=f12e190] [cursor=pointer]:
+                - /url: /contact-us
+        - navigation "Applications" [ref=f12e191]:
+          - heading "Applications" [level=3] [ref=f12e192]
+          - list [ref=f12e193]:
+            - listitem [ref=f12e194]:
+              - link "Kitchen" [ref=f12e195] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f12e196]:
+              - link "Wardrobe" [ref=f12e197] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f12e198]:
+              - link "Kids Room" [ref=f12e199] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f12e200]:
+              - link "Living Room" [ref=f12e201] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f12e202]:
+              - link "Doors" [ref=f12e203] [cursor=pointer]:
+                - /url: /products
+      - generic [ref=f12e204]:
+        - link "Chawla Plywood home" [ref=f12e205] [cursor=pointer]:
+          - /url: /
+          - img "Chawla Plywood" [ref=f12e206]
+        - generic [ref=f12e207]:
+          - paragraph [ref=f12e208]: Chawla Plywood
+          - generic [ref=f12e209]:
+            - generic [ref=f12e210]: 
+            - text: "Corporate Office: 8A-9A, Basai Road, Gurgaon, Haryana 122001"
+        - link " Get Directions" [ref=f12e211] [cursor=pointer]:
+          - /url: https://www.google.com/maps/search/?api=1&query=8A-9A%20Basai%20Road%20Gurgaon%20Haryana%20122001
+          - generic [ref=f12e212]: 
+          - text: Get Directions
+      - generic [ref=f12e213]:
+        - paragraph [ref=f12e214]: Follow us on
+        - generic [ref=f12e215]:
+          - link "Facebook" [ref=f12e216] [cursor=pointer]:
+            - /url: https://www.facebook.com/
+            - generic [ref=f12e217]: 
+          - link "X" [ref=f12e218] [cursor=pointer]:
+            - /url: https://x.com/
+            - generic [ref=f12e219]: 
+          - link "LinkedIn" [ref=f12e220] [cursor=pointer]:
+            - /url: https://www.linkedin.com/
+            - generic [ref=f12e221]: 
+          - link "Instagram" [ref=f12e222] [cursor=pointer]:
+            - /url: https://www.instagram.com/
+            - generic [ref=f12e223]: 
+          - link "YouTube" [ref=f12e224] [cursor=pointer]:
+            - /url: https://www.youtube.com/
+            - generic [ref=f12e225]: 
+      - generic [ref=f12e226]:
+        - paragraph [ref=f12e227]:
+          - text: Copyright ©
+          - generic [ref=f12e228]: "2026"
+          - text: Chawla Plywood. All Rights Reserved
+        - paragraph [ref=f12e229]: Powered By Rantechnology
+  - text:  
+  - generic "Contact Chawla Plywood" [ref=f12e230]:
+    - link "Call Chawla Plywood" [ref=f12e231] [cursor=pointer]:
+      - /url: tel:+919650024478
+      - generic [aria-hidden] [ref=f12e232]: 
+    - link "Chat with Chawla Plywood on WhatsApp" [ref=f12e233] [cursor=pointer]:
+      - /url: https://wa.me/919650024478?text=Hi%20Chawla%20Plywood%2C%20I%20need%20product%20guidance.
+      - generic [aria-hidden] [ref=f12e234]: 

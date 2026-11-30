@@ -1,11 +1,33 @@
-<% const productHref = product.href || "/product/greenply-platinum-plywood"; %>
-<article class="finish-card fade-up" data-category="<%= product.category %>" data-finish-card>
-  <a class="finish-card__link" href="<%= productHref %>">
-    <div class="finish-card__thumb finish-card__sample">
-      <span class="finish-card__tag"><%= product.tag %></span>
-      <img src="<%= product.image %>" alt="<%= product.alt %>" />
-    </div>
-    <h3><%= product.title %></h3>
-  </a>
-  <a class="finish-card__button" href="<%= productHref %>" aria-label="View <%= product.title %>">View Product</a>
-</article>
+<% const productHref=product.href || `/product/${product.slug}`; %>
+  <% const productCode=product.designCode || product.tag; %>
+    <% const productFamily=Array.isArray(product.productFamilies) ? product.productFamilies.join(", ") : product.productFamily; %>
+<% const productFinish = Array.isArray(product.finishes) ? product.finishes.join(" , ") : product.finish; %>
+<article class=" finish-card fade-up" data-category="<%= product.category %>" data-finish-card>
+      <a class="finish-card__link" href="<%= productHref %>">
+        <div class="finish-card__thumb finish-card__sample">
+          <% if (productCode) { %><span class="finish-card__tag finish-card__code">
+              <%= productCode %>
+            </span>
+            <% } %>
+              <% if (product.image) { %>
+                <img src="<%= product.image %>" alt="<%= product.alt %>" loading="lazy" />
+                <% } %>
+        </div>
+        <h3>
+          <%= product.title %> -
+            <% if (productFamily || productFinish) { %>
+
+              <% if (productFamily) { %><span>
+                  <%= productFamily %>
+                </span>
+                <% } %>
+                  <% if (productFinish) { %><span>
+                      <%= productFinish %>
+                    </span>
+                    <% } %>
+                      <% } %>
+
+        </h3>
+      </a>
+      <a class="finish-card__button" href="<%= productHref %>" aria-label="View <%= product.title %>">View Product</a>
+      </article>

@@ -1,22 +1,4 @@
 <% const productList = typeof products !== "undefined" && Array.isArray(products) ? products : []; %>
-<% const filterGroups = [
-  {
-    title: "Filter By Category",
-    options: ["Laminates", "MDF", "HDHMR", "HDF Flooring", "UV Boards", "Particle Board", "Acrylic Boards"],
-  },
-  {
-    title: "Filter By Subcategory",
-    options: ["Acrylic", "0.8mm Calplus", "Merinolam", "Merinolam Postforming", "Acrylic Plus", "Clear Touch", "Argentum", "Endura", "Essenza", "Fish Bone", "French Bleed", "Handscrapped", "Midas", "Platina", "Radiance", "Tesa Serene"],
-  },
-  {
-    title: "Filter By Material",
-    options: ["Laminate", "Acrylic", "MDF", "HDHMR", "HDF", "Particle Board", "UV Board"],
-  },
-  {
-    title: "Filter By Brand",
-    options: ["Merino", "Action Tesa", "Crossbond"],
-  },
-]; %>
 
 <main>
   <section class="service-banner products-banner pb-140">
@@ -39,7 +21,7 @@
       </div>
     </div>
     <div class="service-banner-bg">
-      <img src="/assets/images/banner/mdf-board.jpeg" alt="Chawla Plywood products" class="flip-img" />
+      <img src="/assets/images/banner/mikasa-products-banner.jpg" alt="Chawla Plywood products" class="flip-img" />
     </div>
   </section>
 
@@ -56,38 +38,62 @@
   <section class="all-products pt-80 pb-140">
     <div class="container-lg">
       <div class="row gutter-30">
-        <aside class="col-12 col-lg-3">
-          <form class="all-products__filters" aria-label="Product filters">
+        <aside class="col-12 col-lg-3 all-products__sidebar" aria-labelledby="productFiltersTitle">
+          <h2 class="all-products__filter-title" id="productFiltersTitle">Filter Products</h2>
+          <form class="all-products__filters" action="<%= productListPath %>" method="get" aria-label="Product filters">
             <% filterGroups.forEach((group) => { %>
               <fieldset class="all-products__filter-group">
                 <legend><%= group.title %></legend>
                 <% group.options.forEach((option, index) => { %>
                   <% const inputId = `${group.title}-${index}`.replace(/[^a-z0-9]+/gi, "-").toLowerCase(); %>
                   <label class="all-products__filter-label" for="<%= inputId %>">
-                    <input class="all-products__filter-checkbox" id="<%= inputId %>" type="checkbox" name="filter" value="<%= option %>" />
-                    <span><%= option %></span>
+                    <input class="all-products__filter-checkbox" id="<%= inputId %>" type="checkbox" name="<%= group.key %>" value="<%= option.value %>" <%= option.selected ? "checked" : "" %> />
+                    <span><%= option.value %></span>
                   </label>
                 <% }) %>
               </fieldset>
             <% }) %>
+            <div class="all-products__filter-actions">
+              <button type="submit">Apply Filters</button>
+              <% if (activeFilters.length) { %><a href="<%= productListPath %>">Clear All</a><% } %>
+            </div>
           </form>
+
         </aside>
 
         <div class="col-12 col-lg-9">
-          <div class="all-products__applied is-empty" data-applied-filters aria-live="polite">
-            <span class="all-products__applied-title">Applied Filters</span>
-            <div class="all-products__applied-list" data-applied-filter-list></div>
+          <% if (activeFilters.length) { %>
+            <div class="all-products__applied" aria-live="polite">
+              <span class="all-products__applied-title">Applied Filters</span>
+              <div class="all-products__applied-list">
+                <% activeFilters.forEach((filter) => { %>
+                  <a class="all-products__filter-chip" href="<%= filter.clearUrl %>" aria-label="Remove <%= filter.value %> <%= filter.label %> filter"><%= filter.value %> ×</a>
+                <% }) %>
+              </div>
+            </div>
+          <% } %>
+
+          <div class="all-products__toolbar">
+            <p class="all-products__results" aria-live="polite">Showing <%= pagination.firstProduct %>–<%= pagination.lastProduct %> of <%= pagination.totalProducts %> products</p>
           </div>
 
-          <div class="all-products__grid">
-            <% productList.forEach((product) => { %>
-              <%- include("../partials/product-card", { product }) %>
-            <% }) %>
-          </div>
+          <% if (productList.length) { %>
+            <div class="all-products__grid<%= productListPath === "/products" ? "" : " all-products__grid--four-columns" %>">
+              <% productList.forEach((product) => { %>
+                <%- include("../partials/product-card", { product }) %>
+              <% }) %>
+            </div>
+          <% } else { %>
+            <p class="all-products__results">No products found.</p>
+          <% } %>
 
-          <div class="all-products__load-more">
-            <button type="button">Load More</button>
-          </div>
+          <% if (pagination.totalPages > 1) { %>
+            <nav class="all-products__load-more" aria-label="Products pagination">
+              <% if (pagination.previousUrl) { %><a href="<%= pagination.previousUrl %>" rel="prev">Previous</a><% } %>
+              <span>Page <%= pagination.currentPage %> of <%= pagination.totalPages %></span>
+              <% if (pagination.nextUrl) { %><a href="<%= pagination.nextUrl %>" rel="next">Next</a><% } %>
+            </nav>
+          <% } %>
         </div>
       </div>
     </div>

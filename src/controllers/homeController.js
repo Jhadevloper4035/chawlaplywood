@@ -1,5 +1,112 @@
 const { buildSeo } = require("../config/seo");
 const AppError = require("../errors/AppError");
+const merinoLaminates = require("../data/merinoLaminates.json");
+
+const PRODUCTS_PER_PAGE = 24;
+const productFilterGroups = [
+  {
+    key: "brand",
+    title: "Brand",
+    values: [...new Set(merinoLaminates.map((product) => product.brand).filter(Boolean))].sort(),
+    valuesFor: (product) => [product.brand],
+    matches: (product, value) => product.brand === value,
+  },
+  {
+    key: "category",
+    title: "Category",
+    values: [...new Set(merinoLaminates.map((product) => product.category).filter(Boolean))].sort(),
+    valuesFor: (product) => [product.category],
+    matches: (product, value) => product.category === value,
+  },
+  {
+    key: "subcategory",
+    title: "Sub-category",
+    values: [...new Set(merinoLaminates.flatMap((product) => product.productFamilies))].sort(),
+    valuesFor: (product) => product.productFamilies,
+    matches: (product, value) => product.productFamilies.includes(value),
+  },
+  {
+    key: "finish",
+    title: "Finish",
+    values: [...new Set(merinoLaminates.flatMap((product) => product.finishes))].filter(Boolean).sort(),
+    valuesFor: (product) => product.finishes,
+    matches: (product, value) => product.finishes.includes(value),
+  },
+  {
+    key: "colour",
+    title: "Colour",
+    values: [...new Set(merinoLaminates.flatMap((product) => product.colours))].filter(Boolean).sort(),
+    valuesFor: (product) => product.colours,
+    matches: (product, value) => product.colours.includes(value),
+  },
+];
+
+const queryValues = (value) => (Array.isArray(value) ? value : [value])
+  .filter((item) => typeof item === "string");
+
+const slugify = (value) => value.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+
+const productCategories = [...new Set(merinoLaminates.map((product) => product.category).filter(Boolean))];
+
+const productFiltersFromQuery = (query = {}) => Object.fromEntries(productFilterGroups.map((group) => [
+  group.key,
+  [...new Set(queryValues(query[group.key]).filter((value) => group.values.includes(value)))],
+]));
+
+const filterGroupsFor = (selectedFilters) => productFilterGroups.map((group, index) => {
+  const parentGroups = productFilterGroups.slice(0, index);
+  const values = [...new Set(merinoLaminates
+    .filter((product) => parentGroups.every((parentGroup) => (
+      !selectedFilters[parentGroup.key].length
+      || selectedFilters[parentGroup.key].some((value) => parentGroup.matches(product, value))
+    )))
+    .flatMap(group.valuesFor))]
+    .filter(Boolean)
+    .sort();
+
+  return {
+    ...group,
+    options: values.map((value) => ({
+      value,
+      selected: selectedFilters[group.key].includes(value),
+    })),
+  };
+});
+
+const productListUrl = (filters, page = 1, path = "/products") => {
+  const params = new URLSearchParams();
+
+  productFilterGroups.forEach((group) => {
+    filters[group.key].forEach((value) => params.append(group.key, value));
+  });
+
+  if (page > 1) params.set("page", page);
+  const query = params.toString();
+  return query ? `${path}?${query}` : path;
+};
+
+const productScopeFromParams = (params = {}) => {
+  if (!params.categorySlug) return { path: "/products" };
+
+  const category = productCategories.find((item) => slugify(item) === params.categorySlug);
+  if (!category) return null;
+
+  if (!params.subCategorySlug) {
+    return { category, path: `/products/${slugify(category)}` };
+  }
+
+  const subCategory = [...new Set(merinoLaminates
+    .filter((product) => product.category === category)
+    .flatMap((product) => product.productFamilies))]
+    .find((item) => slugify(item) === params.subCategorySlug);
+  if (!subCategory) return null;
+
+  return {
+    category,
+    subCategory,
+    path: `/products/${slugify(category)}/${slugify(subCategory)}`,
+  };
+};
 
 const boardProducts = [
   {
@@ -112,6 +219,7 @@ const greenplyPlatinumProduct = {
 
 const productsBySlug = {
   [greenplyPlatinumProduct.slug]: greenplyPlatinumProduct,
+  ...Object.fromEntries(merinoLaminates.map((product) => [product.slug, product])),
 };
 
 exports.index = (req, res) => {
@@ -124,30 +232,72 @@ exports.index = (req, res) => {
         "Chawla Plywood, MDF boards, HDHMR boards, particle board, plywood, laminates, veneers, wall panels, louvers",
       path: "/",
       image: "/assets/images/banner/10.jpg",
-      schema: {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        name: "Chawla Plywood",
-        description:
-          "MDF, HDHMR, plywood, laminates, veneers, wall panels, louvers, and decorative board solutions.",
-      },
     }),
     view: "pages/index",
     boardProducts,
   });
 };
 
-exports.products = (req, res) => {
+exports.products = (req, res, next) => {
+  const scope = productScopeFromParams(req.params);
+  if (!scope) return next(new AppError("Product category not found", 404));
+
+  const selectedFilters = productFiltersFromQuery(req.query);
+  const filteredProducts = merinoLaminates.filter((product) => (
+    (!scope.category || product.category === scope.category)
+    && (!scope.subCategory || product.productFamilies.includes(scope.subCategory))
+    && productFilterGroups.every((group) => (
+      !selectedFilters[group.key].length
+      || selectedFilters[group.key].some((value) => group.matches(product, value))
+    ))
+  ));
+  const totalPages = Math.max(Math.ceil(filteredProducts.length / PRODUCTS_PER_PAGE), 1);
+  const requestedPage = Number.parseInt(req.query?.page, 10);
+  const currentPage = Number.isSafeInteger(requestedPage) && requestedPage > 0
+    ? Math.min(requestedPage, totalPages)
+    : 1;
+  const startIndex = (currentPage - 1) * PRODUCTS_PER_PAGE;
+  const activeFilters = productFilterGroups.flatMap((group) => selectedFilters[group.key].map((value) => {
+    const filtersWithoutValue = {
+      ...selectedFilters,
+      [group.key]: selectedFilters[group.key].filter((item) => item !== value),
+    };
+
+    return {
+      label: group.title,
+      value,
+      clearUrl: productListUrl(filtersWithoutValue, 1, scope.path),
+    };
+  }));
+
+  const pageProducts = filteredProducts.slice(startIndex, startIndex + PRODUCTS_PER_PAGE);
+  const title = `${scope.subCategory || scope.category || "Products"} | Chawla Plywood`;
+  const description =
+    "Browse Chawla Plywood laminates, veneers, acrylic boards, UV boards, plywood, and interior board products.";
+  const path = productListUrl(selectedFilters, currentPage, scope.path);
+  const image = "/assets/images/products/1.jpeg";
+
   res.render("public/layouts/main", {
     seo: buildSeo({
-      title: "Products | Chawla Plywood",
-      description:
-        "Browse Chawla Plywood laminates, veneers, acrylic boards, UV boards, plywood, and interior board products.",
-      path: "/products",
-      image: "/assets/images/products/1.jpeg",
+      title,
+      description,
+      path,
+      image,
     }),
     view: "pages/products",
-    products: boardProducts,
+    productListPath: scope.path,
+    products: pageProducts,
+    filterGroups: filterGroupsFor(selectedFilters),
+    activeFilters,
+    pagination: {
+      currentPage,
+      totalPages,
+      totalProducts: filteredProducts.length,
+      firstProduct: filteredProducts.length ? startIndex + 1 : 0,
+      lastProduct: Math.min(startIndex + PRODUCTS_PER_PAGE, filteredProducts.length),
+      previousUrl: currentPage > 1 ? productListUrl(selectedFilters, currentPage - 1, scope.path) : null,
+      nextUrl: currentPage < totalPages ? productListUrl(selectedFilters, currentPage + 1, scope.path) : null,
+    },
   });
 };
 
@@ -190,6 +340,18 @@ exports.contact = (req, res) => {
   });
 };
 
+exports.blogs = (req, res) => {
+  res.render("public/layouts/main", {
+    seo: buildSeo({
+      title: "Blogs | Chawla Plywood",
+      description: "Practical material-selection guidance for furniture and interior projects.",
+      path: "/news",
+      image: "/assets/images/banner/architects-and-designers.jpg",
+    }),
+    view: "pages/blogs/main",
+  });
+};
+
 exports.greenply = (req, res) => {
   res.render("public/layouts/main", {
     seo: buildSeo({
@@ -219,7 +381,17 @@ exports.merino = (req, res) => {
   });
 };
 
-exports.merinoLaminates = (req, res) => res.redirect("/products");
+exports.merinoLaminates = (req, res) => {
+  res.render("public/layouts/main", {
+    seo: buildSeo({
+      title: "Merino Laminates | Chawla Plywood",
+      description: "Explore Merino laminate collections for furniture and interior surfaces at Chawla Plywood.",
+      path: "/brand/merino/laminate",
+      image: "/assets/images/banner/meerino-laminate-banner-1.webp",
+    }),
+    view: "pages/brand/merino/category/laminate/main",
+  });
+};
 
 exports.merinoPanels = (req, res) => {
   res.render("public/layouts/main", {
@@ -420,11 +592,10 @@ exports.productDetail = (req, res, next) => {
       keywords: product.seo.keywords,
       path: `/product/${product.slug}`,
       image: product.seo.image,
-      type: "product",
     }),
     view: "pages/product-detail",
     product,
-    relatedProducts: boardProducts.slice(1, 5),
-    recentProducts: boardProducts.slice(4, 8),
+    relatedProducts: merinoLaminates.filter((item) => item.slug !== product.slug).slice(0, 4),
+    recentProducts: merinoLaminates.filter((item) => item.slug !== product.slug).slice(4, 8),
   });
 };

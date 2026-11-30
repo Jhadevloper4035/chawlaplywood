@@ -25,6 +25,8 @@ npm run check
 
 Copy `.env.example` to `.env` when local environment values are needed.
 
+Set `MONGODB_URI` to the connection string for the MongoDB database before starting the app. The server starts only after MongoDB connects. Connection pooling defaults to `MONGODB_MAX_POOL_SIZE=10` and `MONGODB_MIN_POOL_SIZE=0`; the minimum cannot exceed the maximum.
+
 ## SEO Per Page
 
 Every page should pass a `seo` object when rendering a view:
@@ -60,3 +62,9 @@ seo: buildSeo({
   type: "product",
 });
 ```
+
+## Structured Data
+
+`buildSeo` adds the same canonical `WebPage` schema for every page. Pass each page's title, description, and path explicitly.
+
+Only pass fields stored on the product or blog record; do not add prices, stock, authors, or publication dates that are unknown.

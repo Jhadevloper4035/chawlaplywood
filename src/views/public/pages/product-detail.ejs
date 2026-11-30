@@ -20,7 +20,7 @@
       </div>
     </div>
     <div class="service-banner-bg">
-      <img src="/assets/images/banner/mdf-board.jpeg" alt="Chawla Plywood products" class="flip-img" />
+      <img src="/assets/images/banner/mikasa-products-banner.jpg" alt="Chawla Plywood products" class="flip-img" />
     </div>
   </section>
 
@@ -40,7 +40,9 @@
       <div class="product-detail__layout">
         <div class="product-detail__gallery" data-product-gallery aria-label="<%= product.title %> images">
           <figure class="product-detail__preview" data-product-zoom>
-            <img src="<%= product.images[0] %>" alt="<%= product.title %>" data-product-preview />
+            <% if (product.images[0]) { %>
+              <img src="<%= product.images[0] %>" alt="<%= product.title %>" data-product-preview />
+            <% } %>
             <span class="product-detail__zoom-icon" aria-hidden="true">
               <i class="ti ti-search"></i>
             </span>
@@ -79,10 +81,12 @@
               <span>Make an Inquiry</span>
               <i class="ti ti-message-circle"></i>
             </button>
-            <a class="product-detail__download" href="<%= product.pdf %>" download>
-              <span>Download PDF</span>
-              <i class="ti ti-download"></i>
-            </a>
+            <% if (product.pdf) { %>
+              <a class="product-detail__download" href="<%= product.pdf %>" download>
+                <span>Download PDF</span>
+                <i class="ti ti-download"></i>
+              </a>
+            <% } %>
             <button class="product-detail__share" type="button" data-bs-toggle="modal" data-bs-target="#productShareModal">
               <span>Share</span>
               <i class="ti ti-share-3"></i>

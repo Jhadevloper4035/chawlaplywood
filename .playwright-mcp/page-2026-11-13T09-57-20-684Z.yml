@@ -1,0 +1,721 @@
+- generic [ref=f15e2]:
+  - generic [ref=f15e4]:
+    - generic [ref=f15e5]: LOADING
+    - generic [ref=f15e9]: 9%
+  - banner [ref=f15e10]:
+    - navigation [ref=f15e15]:
+      - link [ref=f15e17] [cursor=pointer]:
+        - /url: /
+        - img "Chawla Plywood" [ref=f15e18]
+      - generic [ref=f15e19]:
+        - list [ref=f15e21]:
+          - listitem [ref=f15e22]:
+            - link "Home" [ref=f15e23] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f15e24]:
+            - link "About Us" [ref=f15e25] [cursor=pointer]:
+              - /url: /about-us
+          - listitem [ref=f15e26]:
+            - link "Products" [ref=f15e27] [cursor=pointer]:
+              - /url: /products
+          - listitem [ref=f15e28]:
+            - link "Blogs" [ref=f15e29] [cursor=pointer]:
+              - /url: /news
+          - listitem [ref=f15e30]:
+            - link "Career" [ref=f15e31] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f15e32]:
+            - link "Contact Us" [ref=f15e33] [cursor=pointer]:
+              - /url: /contact-us
+        - button "G G e e t t Q Q u u o o t t e e" [ref=f15e36] [cursor=pointer]:
+          - generic [ref=f15e37]:
+            - generic [ref=f15e38]: G G
+            - generic [ref=f15e39]: e e
+            - generic [ref=f15e40]: t t
+            - generic [ref=f15e42]: Q Q
+            - generic [ref=f15e43]: u u
+            - generic [ref=f15e44]: o o
+            - generic [ref=f15e45]: t t
+            - generic [ref=f15e46]: e e
+  - text: + + + + + + + + + + + + + +
+  - main [ref=f15e47]:
+    - generic [ref=f15e48]:
+      - generic [ref=f15e50]:
+        - heading "Products" [level=2] [ref=f15e53]
+        - paragraph [ref=f15e56]: Explore laminates, boards, flooring, and decorative surfaces.
+      - img "Chawla Plywood products" [ref=f15e58]
+    - navigation "Breadcrumb" [ref=f15e59]:
+      - list [ref=f15e61]:
+        - listitem [ref=f15e62]:
+          - link "Home" [ref=f15e63] [cursor=pointer]:
+            - /url: /
+          - text: ">"
+        - listitem [ref=f15e64]:
+          - link "Products" [ref=f15e65] [cursor=pointer]:
+            - /url: /products
+          - text: ">"
+        - listitem [ref=f15e66]: All Products
+    - generic [ref=f15e69]:
+      - complementary "Filter Products" [ref=f15e70]:
+        - heading "Filter Products" [level=2] [ref=f15e71]
+        - form "Product filters" [ref=f15e72]:
+          - group "Brand" [ref=f15e73]:
+            - generic [ref=f15e75]:
+              - checkbox "Merino" [ref=f15e76]
+              - generic [ref=f15e77]: Merino
+          - group "Category" [ref=f15e78]:
+            - generic [ref=f15e80]:
+              - checkbox "Laminates" [ref=f15e81]
+              - generic [ref=f15e82]: Laminates
+          - group "Sub-category" [ref=f15e83]:
+            - generic [ref=f15e85]:
+              - checkbox "Acrylic Laminates" [ref=f15e86]
+              - generic [ref=f15e87]: Acrylic Laminates
+            - generic [ref=f15e88]:
+              - checkbox "Calplus" [ref=f15e89]
+              - generic [ref=f15e90]: Calplus
+            - generic [ref=f15e91]:
+              - checkbox "Merinolam" [ref=f15e92]
+              - generic [ref=f15e93]: Merinolam
+            - generic [ref=f15e94]:
+              - checkbox "Merinolam Postforming" [ref=f15e95]
+              - generic [ref=f15e96]: Merinolam Postforming
+          - group "Finish" [ref=f15e97]:
+            - generic [ref=f15e99]:
+              - checkbox "Bark" [ref=f15e100]
+              - generic [ref=f15e101]: Bark
+            - generic [ref=f15e102]:
+              - checkbox "Brush" [ref=f15e103]
+              - generic [ref=f15e104]: Brush
+            - generic [ref=f15e105]:
+              - checkbox "Cement" [ref=f15e106]
+              - generic [ref=f15e107]: Cement
+            - generic [ref=f15e108]:
+              - checkbox "Chalk Board Chalk Board 1220 X 2440 4' X 8" [ref=f15e109]
+              - generic [ref=f15e110]: Chalk Board Chalk Board 1220 X 2440 4' X 8
+            - generic [ref=f15e111]:
+              - checkbox "Chimera" [ref=f15e112]
+              - generic [ref=f15e113]: Chimera
+            - generic [ref=f15e114]:
+              - checkbox "Crossfire" [ref=f15e115]
+              - generic [ref=f15e116]: Crossfire
+            - generic [ref=f15e117]:
+              - checkbox "Drizzle" [ref=f15e118]
+              - generic [ref=f15e119]: Drizzle
+            - generic [ref=f15e120]:
+              - checkbox "Fabric" [ref=f15e121]
+              - generic [ref=f15e122]: Fabric
+            - generic [ref=f15e123]:
+              - checkbox "Flicker" [ref=f15e124]
+              - generic [ref=f15e125]: Flicker
+            - generic [ref=f15e126]:
+              - checkbox "Gemstone" [ref=f15e127]
+              - generic [ref=f15e128]: Gemstone
+            - generic [ref=f15e129]:
+              - checkbox "Glaze Glaze 1220 X 2440 4' X 8" [ref=f15e130]
+              - generic [ref=f15e131]: Glaze Glaze 1220 X 2440 4' X 8
+            - generic [ref=f15e132]:
+              - checkbox "Grains" [ref=f15e133]
+              - generic [ref=f15e134]: Grains
+            - generic [ref=f15e135]:
+              - checkbox "Hi-Gloss" [ref=f15e136]
+              - generic [ref=f15e137]: Hi-Gloss
+            - generic [ref=f15e138]:
+              - checkbox "Horizon" [ref=f15e139]
+              - generic [ref=f15e140]: Horizon
+            - generic [ref=f15e141]:
+              - checkbox "Impression" [ref=f15e142]
+              - generic [ref=f15e143]: Impression
+            - generic [ref=f15e144]:
+              - checkbox "Jewel" [ref=f15e145]
+              - generic [ref=f15e146]: Jewel
+            - generic [ref=f15e147]:
+              - checkbox "Linen" [ref=f15e148]
+              - generic [ref=f15e149]: Linen
+            - generic [ref=f15e150]:
+              - checkbox "Matt" [ref=f15e151]
+              - generic [ref=f15e152]: Matt
+            - generic [ref=f15e153]:
+              - checkbox "Microline" [ref=f15e154]
+              - generic [ref=f15e155]: Microline
+            - generic [ref=f15e156]:
+              - checkbox "Monte" [ref=f15e157]
+              - generic [ref=f15e158]: Monte
+            - generic [ref=f15e159]:
+              - checkbox "N/A" [ref=f15e160]
+              - generic [ref=f15e161]: N/A
+            - generic [ref=f15e162]:
+              - checkbox "Nubuck Leather" [ref=f15e163]
+              - generic [ref=f15e164]: Nubuck Leather
+            - generic [ref=f15e165]:
+              - checkbox "Opal" [ref=f15e166]
+              - generic [ref=f15e167]: Opal
+            - generic [ref=f15e168]:
+              - checkbox "Oriental Oriental 1220 X 2440 4' X 8 Super Gloss Super Gloss 1220 X 2440 4' X 8" [ref=f15e169]
+              - generic [ref=f15e170]: Oriental Oriental 1220 X 2440 4' X 8 Super Gloss Super Gloss 1220 X 2440 4' X 8
+            - generic [ref=f15e171]:
+              - checkbox "Parrish Parrish 1220 X 2440 4' X 8'" [ref=f15e172]
+              - generic [ref=f15e173]: Parrish Parrish 1220 X 2440 4' X 8'
+            - generic [ref=f15e174]:
+              - checkbox "Pebble Touch" [ref=f15e175]
+              - generic [ref=f15e176]: Pebble Touch
+            - generic [ref=f15e177]:
+              - checkbox "Ridge" [ref=f15e178]
+              - generic [ref=f15e179]: Ridge
+            - generic [ref=f15e180]:
+              - checkbox "Sawcut" [ref=f15e181]
+              - generic [ref=f15e182]: Sawcut
+            - generic [ref=f15e183]:
+              - checkbox "Streak" [ref=f15e184]
+              - generic [ref=f15e185]: Streak
+            - generic [ref=f15e186]:
+              - checkbox "Suede" [ref=f15e187]
+              - generic [ref=f15e188]: Suede
+            - generic [ref=f15e189]:
+              - checkbox "Super Gloss Super Gloss 1220 X 2440 4' X 8" [ref=f15e190]
+              - generic [ref=f15e191]: Super Gloss Super Gloss 1220 X 2440 4' X 8
+            - generic [ref=f15e192]:
+              - checkbox "Super Gloss Super Gloss 1220 X 2440 4' X 8 Urbanwood Urbanwood 1220 X 2440 4' X 8" [ref=f15e193]
+              - generic [ref=f15e194]: Super Gloss Super Gloss 1220 X 2440 4' X 8 Urbanwood Urbanwood 1220 X 2440 4' X 8
+            - generic [ref=f15e195]:
+              - checkbox "Super Gloss Super Gloss 1220 X 2440 4' X 8 Vetra Vetra 1220 X 2440 4' X 8" [ref=f15e196]
+              - generic [ref=f15e197]: Super Gloss Super Gloss 1220 X 2440 4' X 8 Vetra Vetra 1220 X 2440 4' X 8
+            - generic [ref=f15e198]:
+              - checkbox "Ultra Gloss Ultra Gloss 1220 X 2440 4' X 8'" [ref=f15e199]
+              - generic [ref=f15e200]: Ultra Gloss Ultra Gloss 1220 X 2440 4' X 8'
+            - generic [ref=f15e201]:
+              - checkbox "Valley" [ref=f15e202]
+              - generic [ref=f15e203]: Valley
+            - generic [ref=f15e204]:
+              - checkbox "Veneer" [ref=f15e205]
+              - generic [ref=f15e206]: Veneer
+            - generic [ref=f15e207]:
+              - checkbox "Venza" [ref=f15e208]
+              - generic [ref=f15e209]: Venza
+            - generic [ref=f15e210]:
+              - checkbox "Vertiline" [ref=f15e211]
+              - generic [ref=f15e212]: Vertiline
+            - generic [ref=f15e213]:
+              - checkbox "Vetra Vetra 1220 X 2440 4' X 8 Super Gloss Super Gloss 1220 X 2440 4' X 8" [ref=f15e214]
+              - generic [ref=f15e215]: Vetra Vetra 1220 X 2440 4' X 8 Super Gloss Super Gloss 1220 X 2440 4' X 8
+            - generic [ref=f15e216]:
+              - checkbox "Wave" [ref=f15e217]
+              - generic [ref=f15e218]: Wave
+            - generic [ref=f15e219]:
+              - checkbox "Whitney Whitney 1220 X 2440 4' X 8'" [ref=f15e220]
+              - generic [ref=f15e221]: Whitney Whitney 1220 X 2440 4' X 8'
+            - generic [ref=f15e222]:
+              - checkbox "Woven" [ref=f15e223]
+              - generic [ref=f15e224]: Woven
+            - generic [ref=f15e225]:
+              - checkbox "XT Matt XT Matt 1220 X 2440 4 X 8" [ref=f15e226]
+              - generic [ref=f15e227]: XT Matt XT Matt 1220 X 2440 4 X 8
+          - group "Colour" [ref=f15e228]:
+            - generic [ref=f15e230]:
+              - checkbox "Beige" [ref=f15e231]
+              - generic [ref=f15e232]: Beige
+            - generic [ref=f15e233]:
+              - checkbox "Black" [ref=f15e234]
+              - generic [ref=f15e235]: Black
+            - generic [ref=f15e236]:
+              - checkbox "Blue" [ref=f15e237]
+              - generic [ref=f15e238]: Blue
+            - generic [ref=f15e239]:
+              - checkbox "Brown" [ref=f15e240]
+              - generic [ref=f15e241]: Brown
+            - generic [ref=f15e242]:
+              - checkbox "Green" [ref=f15e243]
+              - generic [ref=f15e244]: Green
+            - generic [ref=f15e245]:
+              - checkbox "Grey" [ref=f15e246]
+              - generic [ref=f15e247]: Grey
+            - generic [ref=f15e248]:
+              - checkbox "Metallic" [ref=f15e249]
+              - generic [ref=f15e250]: Metallic
+            - generic [ref=f15e251]:
+              - checkbox "Multicolor" [ref=f15e252]
+              - generic [ref=f15e253]: Multicolor
+            - generic [ref=f15e254]:
+              - checkbox "Orange" [ref=f15e255]
+              - generic [ref=f15e256]: Orange
+            - generic [ref=f15e257]:
+              - checkbox "Pink" [ref=f15e258]
+              - generic [ref=f15e259]: Pink
+            - generic [ref=f15e260]:
+              - checkbox "Purple" [ref=f15e261]
+              - generic [ref=f15e262]: Purple
+            - generic [ref=f15e263]:
+              - checkbox "Red" [ref=f15e264]
+              - generic [ref=f15e265]: Red
+            - generic [ref=f15e266]:
+              - checkbox "White" [ref=f15e267]
+              - generic [ref=f15e268]: White
+            - generic [ref=f15e269]:
+              - checkbox "Yellow" [ref=f15e270]
+              - generic [ref=f15e271]: Yellow
+          - button "Apply Filters" [ref=f15e273] [cursor=pointer]
+      - generic [ref=f15e274]:
+        - paragraph [ref=f15e276]: Showing 1–24 of 713 products
+        - generic [ref=f15e277]:
+          - article [ref=f15e278]:
+            - 'link "10002 Design #10002 - Mangfall Beech Mangfall Beech - Merinolam, Merinolam Postforming Suede" [ref=f15e279] [cursor=pointer]':
+              - /url: /product/10002-mangfall-beech
+              - generic [ref=f15e280]:
+                - generic [ref=f15e281]: "10002"
+                - 'img "Design #10002 - Mangfall Beech" [ref=f15e282]'
+              - heading "Mangfall Beech - Merinolam, Merinolam Postforming Suede" [level=3] [ref=f15e283]:
+                - text: Mangfall Beech -
+                - generic [ref=f15e284]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e285]: Suede
+            - link "View Mangfall Beech" [ref=f15e286] [cursor=pointer]:
+              - /url: /product/10002-mangfall-beech
+              - text: View Product
+          - article [ref=f15e287]:
+            - 'link "10007 Design #10007 - Douglas Fresco Pine Douglas Fresco Pine - Merinolam, Merinolam Postforming Suede" [ref=f15e288] [cursor=pointer]':
+              - /url: /product/10007-douglas-fresco-pine
+              - generic [ref=f15e289]:
+                - generic [ref=f15e290]: "10007"
+                - 'img "Design #10007 - Douglas Fresco Pine" [ref=f15e291]'
+              - heading "Douglas Fresco Pine - Merinolam, Merinolam Postforming Suede" [level=3] [ref=f15e292]:
+                - text: Douglas Fresco Pine -
+                - generic [ref=f15e293]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e294]: Suede
+            - link "View Douglas Fresco Pine" [ref=f15e295] [cursor=pointer]:
+              - /url: /product/10007-douglas-fresco-pine
+              - text: View Product
+          - article [ref=f15e296]:
+            - 'link "10009 Design #10009 - Country Beech Country Beech - Merinolam, Merinolam Postforming Suede" [ref=f15e297] [cursor=pointer]':
+              - /url: /product/10009-country-beech
+              - generic [ref=f15e298]:
+                - generic [ref=f15e299]: "10009"
+                - 'img "Design #10009 - Country Beech" [ref=f15e300]'
+              - heading "Country Beech - Merinolam, Merinolam Postforming Suede" [level=3] [ref=f15e301]:
+                - text: Country Beech -
+                - generic [ref=f15e302]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e303]: Suede
+            - link "View Country Beech" [ref=f15e304] [cursor=pointer]:
+              - /url: /product/10009-country-beech
+              - text: View Product
+          - article [ref=f15e305]:
+            - 'link "10012 Design #10012 - Oxford Cherry Oxford Cherry - Merinolam, Merinolam Postforming Suede" [ref=f15e306] [cursor=pointer]':
+              - /url: /product/10012-oxford-cherry
+              - generic [ref=f15e307]:
+                - generic [ref=f15e308]: "10012"
+                - 'img "Design #10012 - Oxford Cherry" [ref=f15e309]'
+              - heading "Oxford Cherry - Merinolam, Merinolam Postforming Suede" [level=3] [ref=f15e310]:
+                - text: Oxford Cherry -
+                - generic [ref=f15e311]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e312]: Suede
+            - link "View Oxford Cherry" [ref=f15e313] [cursor=pointer]:
+              - /url: /product/10012-oxford-cherry
+              - text: View Product
+          - article [ref=f15e314]:
+            - 'link "10013 Design #10013 - Papua Rose Papua Rose - Merinolam, Merinolam Postforming Suede" [ref=f15e315] [cursor=pointer]':
+              - /url: /product/10013-papua-rose
+              - generic [ref=f15e316]:
+                - generic [ref=f15e317]: "10013"
+                - 'img "Design #10013 - Papua Rose" [ref=f15e318]'
+              - heading "Papua Rose - Merinolam, Merinolam Postforming Suede" [level=3] [ref=f15e319]:
+                - text: Papua Rose -
+                - generic [ref=f15e320]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e321]: Suede
+            - link "View Papua Rose" [ref=f15e322] [cursor=pointer]:
+              - /url: /product/10013-papua-rose
+              - text: View Product
+          - article [ref=f15e323]:
+            - 'link "10016 Design #10016 - Precious Beech Precious Beech - Merinolam, Merinolam Postforming Suede" [ref=f15e324] [cursor=pointer]':
+              - /url: /product/10016-precious-beech
+              - generic [ref=f15e325]:
+                - generic [ref=f15e326]: "10016"
+                - 'img "Design #10016 - Precious Beech" [ref=f15e327]'
+              - heading "Precious Beech - Merinolam, Merinolam Postforming Suede" [level=3] [ref=f15e328]:
+                - text: Precious Beech -
+                - generic [ref=f15e329]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e330]: Suede
+            - link "View Precious Beech" [ref=f15e331] [cursor=pointer]:
+              - /url: /product/10016-precious-beech
+              - text: View Product
+          - article [ref=f15e332]:
+            - 'link "10019 Design #10019 - Sapelle Sapelle - Merinolam, Merinolam Postforming Suede" [ref=f15e333] [cursor=pointer]':
+              - /url: /product/10019-sapelle
+              - generic [ref=f15e334]:
+                - generic [ref=f15e335]: "10019"
+                - 'img "Design #10019 - Sapelle" [ref=f15e336]'
+              - heading "Sapelle - Merinolam, Merinolam Postforming Suede" [level=3] [ref=f15e337]:
+                - text: Sapelle -
+                - generic [ref=f15e338]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e339]: Suede
+            - link "View Sapelle" [ref=f15e340] [cursor=pointer]:
+              - /url: /product/10019-sapelle
+              - text: View Product
+          - article [ref=f15e341]:
+            - 'link "10024 Design #10024 - Black Cherry Black Cherry - Merinolam, Merinolam Postforming Suede" [ref=f15e342] [cursor=pointer]':
+              - /url: /product/10024-black-cherry
+              - generic [ref=f15e343]:
+                - generic [ref=f15e344]: "10024"
+                - 'img "Design #10024 - Black Cherry" [ref=f15e345]'
+              - heading "Black Cherry - Merinolam, Merinolam Postforming Suede" [level=3] [ref=f15e346]:
+                - text: Black Cherry -
+                - generic [ref=f15e347]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e348]: Suede
+            - link "View Black Cherry" [ref=f15e349] [cursor=pointer]:
+              - /url: /product/10024-black-cherry
+              - text: View Product
+          - article [ref=f15e350]:
+            - 'link "10031 Design #10031 - Fine Oak Fine Oak - Merinolam, Merinolam Postforming Suede" [ref=f15e351] [cursor=pointer]':
+              - /url: /product/10031-fine-oak
+              - generic [ref=f15e352]:
+                - generic [ref=f15e353]: "10031"
+                - 'img "Design #10031 - Fine Oak" [ref=f15e354]'
+              - heading "Fine Oak - Merinolam, Merinolam Postforming Suede" [level=3] [ref=f15e355]:
+                - text: Fine Oak -
+                - generic [ref=f15e356]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e357]: Suede
+            - link "View Fine Oak" [ref=f15e358] [cursor=pointer]:
+              - /url: /product/10031-fine-oak
+              - text: View Product
+          - article [ref=f15e359]:
+            - 'link "10036 Design #10036 - White Beech White Beech - Merinolam, Merinolam Postforming Suede" [ref=f15e360] [cursor=pointer]':
+              - /url: /product/10036-white-beech
+              - generic [ref=f15e361]:
+                - generic [ref=f15e362]: "10036"
+                - 'img "Design #10036 - White Beech" [ref=f15e363]'
+              - heading "White Beech - Merinolam, Merinolam Postforming Suede" [level=3] [ref=f15e364]:
+                - text: White Beech -
+                - generic [ref=f15e365]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e366]: Suede
+            - link "View White Beech" [ref=f15e367] [cursor=pointer]:
+              - /url: /product/10036-white-beech
+              - text: View Product
+          - article [ref=f15e368]:
+            - 'link "10039 Design #10039 - Intal Beech Intal Beech - Merinolam, Merinolam Postforming Suede" [ref=f15e369] [cursor=pointer]':
+              - /url: /product/10039-intal-beech
+              - generic [ref=f15e370]:
+                - generic [ref=f15e371]: "10039"
+                - 'img "Design #10039 - Intal Beech" [ref=f15e372]'
+              - heading "Intal Beech - Merinolam, Merinolam Postforming Suede" [level=3] [ref=f15e373]:
+                - text: Intal Beech -
+                - generic [ref=f15e374]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e375]: Suede
+            - link "View Intal Beech" [ref=f15e376] [cursor=pointer]:
+              - /url: /product/10039-intal-beech
+              - text: View Product
+          - article [ref=f15e377]:
+            - 'link "10039 Design #10039 | 0.8 - Intal Beech Intal Beech - Calplus Suede" [ref=f15e378] [cursor=pointer]':
+              - /url: /product/10039-intal-beech-0-8
+              - generic [ref=f15e379]:
+                - generic [ref=f15e380]: "10039"
+                - 'img "Design #10039 | 0.8 - Intal Beech" [ref=f15e381]'
+              - heading "Intal Beech - Calplus Suede" [level=3] [ref=f15e382]:
+                - text: Intal Beech -
+                - generic [ref=f15e383]: Calplus
+                - generic [ref=f15e384]: Suede
+            - link "View Intal Beech" [ref=f15e385] [cursor=pointer]:
+              - /url: /product/10039-intal-beech-0-8
+              - text: View Product
+          - article [ref=f15e386]:
+            - 'link "10042 Design #10042 - Golden Beech Golden Beech - Merinolam, Merinolam Postforming Suede" [ref=f15e387] [cursor=pointer]':
+              - /url: /product/10042-golden-beech
+              - generic [ref=f15e388]:
+                - generic [ref=f15e389]: "10042"
+                - 'img "Design #10042 - Golden Beech" [ref=f15e390]'
+              - heading "Golden Beech - Merinolam, Merinolam Postforming Suede" [level=3] [ref=f15e391]:
+                - text: Golden Beech -
+                - generic [ref=f15e392]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e393]: Suede
+            - link "View Golden Beech" [ref=f15e394] [cursor=pointer]:
+              - /url: /product/10042-golden-beech
+              - text: View Product
+          - article [ref=f15e395]:
+            - 'link "10073 Design #10073 - Congo Congo - Merinolam, Merinolam Postforming Wave" [ref=f15e396] [cursor=pointer]':
+              - /url: /product/10073-congo
+              - generic [ref=f15e397]:
+                - generic [ref=f15e398]: "10073"
+                - 'img "Design #10073 - Congo" [ref=f15e399]'
+              - heading "Congo - Merinolam, Merinolam Postforming Wave" [level=3] [ref=f15e400]:
+                - text: Congo -
+                - generic [ref=f15e401]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e402]: Wave
+            - link "View Congo" [ref=f15e403] [cursor=pointer]:
+              - /url: /product/10073-congo
+              - text: View Product
+          - article [ref=f15e404]:
+            - 'link "10077 Design #10077 - Portland Maple Portland Maple - Merinolam, Merinolam Postforming Suede" [ref=f15e405] [cursor=pointer]':
+              - /url: /product/10077-portland-maple
+              - generic [ref=f15e406]:
+                - generic [ref=f15e407]: "10077"
+                - 'img "Design #10077 - Portland Maple" [ref=f15e408]'
+              - heading "Portland Maple - Merinolam, Merinolam Postforming Suede" [level=3] [ref=f15e409]:
+                - text: Portland Maple -
+                - generic [ref=f15e410]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e411]: Suede
+            - link "View Portland Maple" [ref=f15e412] [cursor=pointer]:
+              - /url: /product/10077-portland-maple
+              - text: View Product
+          - article [ref=f15e413]:
+            - 'link "10078 Design #10078 - Sandy Fossil Recon Sandy Fossil Recon - Merinolam, Merinolam Postforming Microline" [ref=f15e414] [cursor=pointer]':
+              - /url: /product/10078-sandy-fossil-recon
+              - generic [ref=f15e415]:
+                - generic [ref=f15e416]: "10078"
+                - 'img "Design #10078 - Sandy Fossil Recon" [ref=f15e417]'
+              - heading "Sandy Fossil Recon - Merinolam, Merinolam Postforming Microline" [level=3] [ref=f15e418]:
+                - text: Sandy Fossil Recon -
+                - generic [ref=f15e419]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e420]: Microline
+            - link "View Sandy Fossil Recon" [ref=f15e421] [cursor=pointer]:
+              - /url: /product/10078-sandy-fossil-recon
+              - text: View Product
+          - article [ref=f15e422]:
+            - link "10079 10079 - Ocean Fossil Recon Ocean Fossil Recon - Merinolam, Merinolam Postforming" [ref=f15e423] [cursor=pointer]:
+              - /url: /product/10079-ocean-fossil-recon
+              - generic [ref=f15e424]:
+                - generic [ref=f15e425]: "10079"
+                - img "10079 - Ocean Fossil Recon" [ref=f15e426]
+              - heading "Ocean Fossil Recon - Merinolam, Merinolam Postforming" [level=3] [ref=f15e427]:
+                - text: Ocean Fossil Recon -
+                - generic [ref=f15e428]: Merinolam, Merinolam Postforming
+            - link "View Ocean Fossil Recon" [ref=f15e429] [cursor=pointer]:
+              - /url: /product/10079-ocean-fossil-recon
+              - text: View Product
+          - article [ref=f15e430]:
+            - link "10081 10081 - Desert Fossil Recon Desert Fossil Recon - Merinolam, Merinolam Postforming" [ref=f15e431] [cursor=pointer]:
+              - /url: /product/10081-desert-fossil-recon
+              - generic [ref=f15e432]:
+                - generic [ref=f15e433]: "10081"
+                - img "10081 - Desert Fossil Recon" [ref=f15e434]
+              - heading "Desert Fossil Recon - Merinolam, Merinolam Postforming" [level=3] [ref=f15e435]:
+                - text: Desert Fossil Recon -
+                - generic [ref=f15e436]: Merinolam, Merinolam Postforming
+            - link "View Desert Fossil Recon" [ref=f15e437] [cursor=pointer]:
+              - /url: /product/10081-desert-fossil-recon
+              - text: View Product
+          - article [ref=f15e438]:
+            - link "10085 10085 - Muddled Straw Muddled Straw - Merinolam, Merinolam Postforming" [ref=f15e439] [cursor=pointer]:
+              - /url: /product/10085-muddled-straw
+              - generic [ref=f15e440]:
+                - generic [ref=f15e441]: "10085"
+                - img "10085 - Muddled Straw" [ref=f15e442]
+              - heading "Muddled Straw - Merinolam, Merinolam Postforming" [level=3] [ref=f15e443]:
+                - text: Muddled Straw -
+                - generic [ref=f15e444]: Merinolam, Merinolam Postforming
+            - link "View Muddled Straw" [ref=f15e445] [cursor=pointer]:
+              - /url: /product/10085-muddled-straw
+              - text: View Product
+          - article [ref=f15e446]:
+            - 'link "10091 Design #10091 - Nova Teak Nova Teak - Merinolam, Merinolam Postforming Suede" [ref=f15e447] [cursor=pointer]':
+              - /url: /product/10091-nova-teak
+              - generic [ref=f15e448]:
+                - generic [ref=f15e449]: "10091"
+                - 'img "Design #10091 - Nova Teak" [ref=f15e450]'
+              - heading "Nova Teak - Merinolam, Merinolam Postforming Suede" [level=3] [ref=f15e451]:
+                - text: Nova Teak -
+                - generic [ref=f15e452]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e453]: Suede
+            - link "View Nova Teak" [ref=f15e454] [cursor=pointer]:
+              - /url: /product/10091-nova-teak
+              - text: View Product
+          - article [ref=f15e455]:
+            - link "10095 10095 - Wild Maple Wild Maple - Merinolam, Merinolam Postforming" [ref=f15e456] [cursor=pointer]:
+              - /url: /product/10095-wild-maple
+              - generic [ref=f15e457]:
+                - generic [ref=f15e458]: "10095"
+                - img "10095 - Wild Maple" [ref=f15e459]
+              - heading "Wild Maple - Merinolam, Merinolam Postforming" [level=3] [ref=f15e460]:
+                - text: Wild Maple -
+                - generic [ref=f15e461]: Merinolam, Merinolam Postforming
+            - link "View Wild Maple" [ref=f15e462] [cursor=pointer]:
+              - /url: /product/10095-wild-maple
+              - text: View Product
+          - article [ref=f15e463]:
+            - 'link "10098 Design #10098 - Vosgas Cherry Vosgas Cherry - Merinolam, Merinolam Postforming Suede" [ref=f15e464] [cursor=pointer]':
+              - /url: /product/10098-vosgas-cherry
+              - generic [ref=f15e465]:
+                - generic [ref=f15e466]: "10098"
+                - 'img "Design #10098 - Vosgas Cherry" [ref=f15e467]'
+              - heading "Vosgas Cherry - Merinolam, Merinolam Postforming Suede" [level=3] [ref=f15e468]:
+                - text: Vosgas Cherry -
+                - generic [ref=f15e469]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e470]: Suede
+            - link "View Vosgas Cherry" [ref=f15e471] [cursor=pointer]:
+              - /url: /product/10098-vosgas-cherry
+              - text: View Product
+          - article [ref=f15e472]:
+            - 'link "10099 Design #10099 - Alaskan Walnut Alaskan Walnut - Merinolam, Merinolam Postforming Suede" [ref=f15e473] [cursor=pointer]':
+              - /url: /product/10099-alaskan-walnut
+              - generic [ref=f15e474]:
+                - generic [ref=f15e475]: "10099"
+                - 'img "Design #10099 - Alaskan Walnut" [ref=f15e476]'
+              - heading "Alaskan Walnut - Merinolam, Merinolam Postforming Suede" [level=3] [ref=f15e477]:
+                - text: Alaskan Walnut -
+                - generic [ref=f15e478]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e479]: Suede
+            - link "View Alaskan Walnut" [ref=f15e480] [cursor=pointer]:
+              - /url: /product/10099-alaskan-walnut
+              - text: View Product
+          - article [ref=f15e481]:
+            - 'link "10122 Design #10122 - Sea Beech Sea Beech - Merinolam, Merinolam Postforming Suede" [ref=f15e482] [cursor=pointer]':
+              - /url: /product/10122-sea-beech
+              - generic [ref=f15e483]:
+                - generic [ref=f15e484]: "10122"
+                - 'img "Design #10122 - Sea Beech" [ref=f15e485]'
+              - heading "Sea Beech - Merinolam, Merinolam Postforming Suede" [level=3] [ref=f15e486]:
+                - text: Sea Beech -
+                - generic [ref=f15e487]: Merinolam, Merinolam Postforming
+                - generic [ref=f15e488]: Suede
+            - link "View Sea Beech" [ref=f15e489] [cursor=pointer]:
+              - /url: /product/10122-sea-beech
+              - text: View Product
+        - navigation "Products pagination" [ref=f15e490]:
+          - generic [ref=f15e491]: Page 1 of 30
+          - link "Next" [ref=f15e492] [cursor=pointer]:
+            - /url: /products?page=2
+  - contentinfo [ref=f15e493]:
+    - generic [ref=f15e494]:
+      - generic [ref=f15e495]:
+        - navigation "Product categories" [ref=f15e496]:
+          - heading "Categories" [level=3] [ref=f15e497]
+          - list [ref=f15e498]:
+            - listitem [ref=f15e499]:
+              - link "Laminates" [ref=f15e500] [cursor=pointer]:
+                - /url: /products/laminates
+            - listitem [ref=f15e501]:
+              - link "Panels" [ref=f15e502] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f15e503]:
+              - link "Solid Surfaces" [ref=f15e504] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f15e505]:
+              - link "FABWOOD" [ref=f15e506] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f15e507]:
+              - link "Fiber Boards" [ref=f15e508] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f15e509]:
+              - link "Chip Boards" [ref=f15e510] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f15e511]:
+              - link "Value Added Boards" [ref=f15e512] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f15e513]:
+              - link "Boards" [ref=f15e514] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f15e515]:
+              - link "Doors" [ref=f15e516] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f15e517]:
+              - link "Veneer Laminates" [ref=f15e518] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f15e519]:
+              - link "MFC" [ref=f15e520] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f15e521]:
+              - link "CenturyLaminates" [ref=f15e522] [cursor=pointer]:
+                - /url: /brand/centuryply/laminates
+            - listitem [ref=f15e523]:
+              - link "CenturyVeneers" [ref=f15e524] [cursor=pointer]:
+                - /url: /brand/centuryply/veneers
+            - listitem [ref=f15e525]:
+              - link "CenturyDoors" [ref=f15e526] [cursor=pointer]:
+                - /url: /brand/centuryply/doors
+        - navigation "Brands" [ref=f15e527]:
+          - heading "Brands" [level=3] [ref=f15e528]
+          - list [ref=f15e529]:
+            - listitem [ref=f15e530]:
+              - link "Greenply" [ref=f15e531] [cursor=pointer]:
+                - /url: /brand/greenply
+            - listitem [ref=f15e532]:
+              - link "Merino" [ref=f15e533] [cursor=pointer]:
+                - /url: /brand/merino
+            - listitem [ref=f15e534]:
+              - link "Action Tesa" [ref=f15e535] [cursor=pointer]:
+                - /url: /brand/action-tesa
+            - listitem [ref=f15e536]:
+              - link "Greenlam" [ref=f15e537] [cursor=pointer]:
+                - /url: /brand/greenlam
+            - listitem [ref=f15e538]:
+              - link "CenturyPly" [ref=f15e539] [cursor=pointer]:
+                - /url: /brand/centuryply
+            - listitem [ref=f15e540]:
+              - link "Crossbond" [ref=f15e541] [cursor=pointer]:
+                - /url: /brand/crossbond
+        - navigation "Quick links" [ref=f15e542]:
+          - heading "Quick Links" [level=3] [ref=f15e543]
+          - list [ref=f15e544]:
+            - listitem [ref=f15e545]:
+              - link "About Us" [ref=f15e546] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=f15e547]:
+              - link "Infrastructure" [ref=f15e548] [cursor=pointer]:
+                - /url: /default/our-projects
+            - listitem [ref=f15e549]:
+              - link "News & Media" [ref=f15e550] [cursor=pointer]:
+                - /url: /news
+            - listitem [ref=f15e551]:
+              - link "Career" [ref=f15e552] [cursor=pointer]:
+                - /url: /default/our-team
+            - listitem [ref=f15e553]:
+              - link "Contact Us" [ref=f15e554] [cursor=pointer]:
+                - /url: /contact-us
+        - navigation "Applications" [ref=f15e555]:
+          - heading "Applications" [level=3] [ref=f15e556]
+          - list [ref=f15e557]:
+            - listitem [ref=f15e558]:
+              - link "Kitchen" [ref=f15e559] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f15e560]:
+              - link "Wardrobe" [ref=f15e561] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f15e562]:
+              - link "Kids Room" [ref=f15e563] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f15e564]:
+              - link "Living Room" [ref=f15e565] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=f15e566]:
+              - link "Doors" [ref=f15e567] [cursor=pointer]:
+                - /url: /products
+      - generic [ref=f15e568]:
+        - link "Chawla Plywood home" [ref=f15e569] [cursor=pointer]:
+          - /url: /
+          - img "Chawla Plywood" [ref=f15e570]
+        - generic [ref=f15e571]:
+          - paragraph [ref=f15e572]: Chawla Plywood
+          - generic [ref=f15e573]:
+            - generic [ref=f15e574]: 
+            - text: "Corporate Office: 8A-9A, Basai Road, Gurgaon, Haryana 122001"
+        - link " Get Directions" [ref=f15e575] [cursor=pointer]:
+          - /url: https://www.google.com/maps/search/?api=1&query=8A-9A%20Basai%20Road%20Gurgaon%20Haryana%20122001
+          - generic [ref=f15e576]: 
+          - text: Get Directions
+      - generic [ref=f15e577]:
+        - paragraph [ref=f15e578]: Follow us on
+        - generic [ref=f15e579]:
+          - link "Facebook" [ref=f15e580] [cursor=pointer]:
+            - /url: https://www.facebook.com/
+            - generic [ref=f15e581]: 
+          - link "X" [ref=f15e582] [cursor=pointer]:
+            - /url: https://x.com/
+            - generic [ref=f15e583]: 
+          - link "LinkedIn" [ref=f15e584] [cursor=pointer]:
+            - /url: https://www.linkedin.com/
+            - generic [ref=f15e585]: 
+          - link "Instagram" [ref=f15e586] [cursor=pointer]:
+            - /url: https://www.instagram.com/
+            - generic [ref=f15e587]: 
+          - link "YouTube" [ref=f15e588] [cursor=pointer]:
+            - /url: https://www.youtube.com/
+            - generic [ref=f15e589]: 
+      - generic [ref=f15e590]:
+        - paragraph [ref=f15e591]:
+          - text: Copyright ©
+          - generic [ref=f15e592]: "2026"
+          - text: Chawla Plywood. All Rights Reserved
+        - paragraph [ref=f15e593]: Powered By Rantechnology
+  - text:  
+  - generic "Contact Chawla Plywood" [ref=f15e594]:
+    - link "Call Chawla Plywood" [ref=f15e595] [cursor=pointer]:
+      - /url: tel:+919650024478
+      - generic [aria-hidden] [ref=f15e596]: 
+    - link "Chat with Chawla Plywood on WhatsApp" [ref=f15e597] [cursor=pointer]:
+      - /url: https://wa.me/919650024478?text=Hi%20Chawla%20Plywood%2C%20I%20need%20product%20guidance.
+      - generic [aria-hidden] [ref=f15e598]: 

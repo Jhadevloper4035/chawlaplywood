@@ -2,9 +2,7 @@ const express = require("express");
 const bodyParser = require("body-parser");
 
 const config = require("./config/appConfig");
-const { buildSeo } = require("./config/seo");
-const footerData = require("./config/footerData");
-const adminRoutes = require("./routes/admin");
+const footerData = require("./data/footerData");
 const webRoutes = require("./routes/web");
 const { notFoundHandler, errorHandler } = require("./middleware/errorHandler");
 
@@ -19,12 +17,10 @@ app.use(bodyParser.json());
 app.use(express.static(config.paths.public));
 
 app.use((req, res, next) => {
-  res.locals.seo = buildSeo({ path: req.originalUrl });
   res.locals.footerData = footerData;
   next();
 });
 
-app.use("/admin", adminRoutes);
 app.use("/", webRoutes);
 
 app.use(notFoundHandler);

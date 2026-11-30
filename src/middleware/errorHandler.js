@@ -9,12 +9,6 @@ const renderNotFound = (req, res) => {
       keywords: "Chawla Plywood",
       path: req.originalUrl,
       robots: "noindex, follow",
-      schema: {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        name: "Page Not Found",
-        description: "The requested page could not be found.",
-      },
     }),
     view: "pages/404",
   });
@@ -28,18 +22,43 @@ const notFoundHandler = (req, res, next) => {
   return next(new AppError("Route not found", 404));
 };
 
-const errorHandler = (error, req, res, next) => {
-  const statusCode = error.statusCode || 500;
-  const message = statusCode === 500 ? "Internal server error" : error.message;
+const normalizeError = (error) => {
+  if (error.isOperational) return error;
 
-  if (req.accepts("html") && statusCode === 404) {
+  if (error.name === "CastError") {
+    return new AppError("Invalid request data", 400);
+  }
+
+  if (error.name === "ValidationError") {
+    return new AppError("Validation failed", 422);
+  }
+
+  if (error.name === "MulterError") {
+    if (error.code === "LIMIT_FILE_SIZE") {
+      return new AppError("File must be 10 MB or smaller", 413);
+    }
+
+    return new AppError("Invalid upload", 400);
+  }
+
+  if (error.code === 11000) {
+    return new AppError("A record with that value already exists", 409);
+  }
+
+  return new AppError("Internal server error");
+};
+
+const errorHandler = (error, req, res, next) => {
+  const appError = normalizeError(error);
+
+  if (req.accepts("html") && appError.statusCode === 404) {
     return renderNotFound(req, res);
   }
 
-  return res.status(statusCode).json({
+  return res.status(appError.statusCode).json({
     success: false,
-    message,
-    errors: error.details || undefined,
+    message: appError.message,
+    errors: appError.details || undefined,
   });
 };
 
